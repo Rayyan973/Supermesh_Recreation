@@ -1,0 +1,92 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 36,
+        "num_vaults": 16,
+        "mini_batch_size": 576,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/CIFAR10_main_models/inceptionv4.csv",
+        "run_name": "inceptionv4",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/models/mesh",
+        "booksim_network": "mesh",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_mesh_36_200.cfg",
+        "allreduce": "pipeline",
+        "verbose": false,
+        "collective": "AR",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 0,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 6,
+        "flits_per_packet": 17,
+        "radix": 4,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "AR",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "total_partial_trees": 4460,
+        "corner_partial_trees": null,
+        "other_partial_trees": null,
+        "corner_set": [
+            0,
+            5,
+            35
+        ],
+        "other_pipeline_sets": null,
+        "remaining_multitree_set": null,
+        "multitree_message_for_pipeline": 0,
+        "nodes": 36,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/mesh/mesh_pipeline_36",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 9224071,
+            "allreduce": {
+                "total": 9224071,
+                "reduce_scatter": 4612044
+            },
+            "total_allgather_packets": 1391520,
+            "total_allgather_waiting_cycles": 555030457860,
+            "total_allgather_waiting_cycles_before": 473116800,
+            "average_allgather_waiting_cycles": 398866,
+            "average_allgather_waiting_cycles_before": 340,
+            "average_allgather_waiting_cycles_total": 399206
+        },
+        "power": {
+            "network": {
+                "dynamic": 2.2105960570859016,
+                "static": 21.0795478645937,
+                "total": 23.2901439216796,
+                "router": {
+                    "dynamic": 1.5299928139147785,
+                    "static": 20.8784467819697,
+                    "total": 22.408439595884477
+                },
+                "link": {
+                    "dynamic": 0.6806032431711232,
+                    "static": 0.20110108262399928,
+                    "total": 0.8817043257951225,
+                    "flits": 47311680
+                }
+            }
+        }
+    }
+}

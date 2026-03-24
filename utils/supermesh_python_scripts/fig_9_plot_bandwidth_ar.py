@@ -184,7 +184,7 @@ def main():
     plt.rcParams["figure.figsize"] = [25.00, 4.0]
     plt.rcParams["figure.autolayout"] = True
     figure, ax1 = plt.subplots(1, 4)
-    folder_path = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
 
     total_nodes = 16
     draw_graph(ax1[0], schemes, names, folder_names, ldata, xlabels, total_nodes, folder_path, '4x4 Mesh & SuperMesh', used_names, metrics, colors_dict, marker_colors_dict, markers_dict)

@@ -1,0 +1,238 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 100,
+        "num_vaults": 16,
+        "mini_batch_size": 1600,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/conv_nets/alexnet.csv",
+        "run_name": "scalability",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/scalability/SM_Alter",
+        "booksim_network": "SM_Alter",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_SM_Alter_100_200.cfg",
+        "allreduce": "pipeline",
+        "verbose": false,
+        "collective": "AG",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 9600000,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 10,
+        "flits_per_packet": 17,
+        "radix": 4,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "AG",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "total_partial_trees": null,
+        "corner_partial_trees": 32,
+        "other_partial_trees": 32,
+        "corner_set": [
+            0,
+            9,
+            99,
+            90
+        ],
+        "other_pipeline_sets": [
+            [
+                1,
+                19,
+                98,
+                80
+            ],
+            [
+                2,
+                29,
+                97,
+                70
+            ],
+            [
+                3,
+                39,
+                96,
+                60
+            ],
+            [
+                4,
+                49,
+                95,
+                50
+            ],
+            [
+                5,
+                59,
+                94,
+                40
+            ],
+            [
+                6,
+                69,
+                93,
+                30
+            ],
+            [
+                7,
+                79,
+                92,
+                20
+            ],
+            [
+                8,
+                89,
+                91,
+                10
+            ],
+            [
+                11,
+                18,
+                88,
+                81
+            ],
+            [
+                12,
+                28,
+                87,
+                71
+            ],
+            [
+                13,
+                38,
+                86,
+                61
+            ],
+            [
+                14,
+                48,
+                85,
+                51
+            ],
+            [
+                15,
+                58,
+                84,
+                41
+            ],
+            [
+                16,
+                68,
+                83,
+                31
+            ],
+            [
+                17,
+                78,
+                82,
+                21
+            ],
+            [
+                22,
+                27,
+                77,
+                72
+            ],
+            [
+                23,
+                37,
+                76,
+                62
+            ],
+            [
+                24,
+                47,
+                75,
+                52
+            ],
+            [
+                25,
+                57,
+                74,
+                42
+            ],
+            [
+                26,
+                67,
+                73,
+                32
+            ],
+            [
+                33,
+                36,
+                66,
+                63
+            ],
+            [
+                34,
+                46,
+                65,
+                53
+            ],
+            [
+                35,
+                56,
+                64,
+                43
+            ],
+            [
+                44,
+                45,
+                55,
+                54
+            ]
+        ],
+        "remaining_multitree_set": null,
+        "multitree_message_for_pipeline": 94,
+        "nodes": 100,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/SM_Alter/SM_Alter_pipeline_100",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 1069161,
+            "allreduce": {
+                "total": 1069161,
+                "reduce_scatter": 0
+            },
+            "total_allgather_packets": 950400,
+            "total_allgather_waiting_cycles": 10461209997,
+            "total_allgather_waiting_cycles_before": 323136000,
+            "average_allgather_waiting_cycles": 11007,
+            "average_allgather_waiting_cycles_before": 340,
+            "average_allgather_waiting_cycles_total": 11347
+        },
+        "power": {
+            "network": {
+                "dynamic": 6.446295708581204,
+                "static": 58.554299623871366,
+                "total": 65.00059533245258,
+                "router": {
+                    "dynamic": 4.441084317732797,
+                    "static": 57.995685505471364,
+                    "total": 62.43676982320416
+                },
+                "link": {
+                    "dynamic": 2.0052113908484066,
+                    "static": 0.5586141184000015,
+                    "total": 2.5638255092484084,
+                    "flits": 16156800
+                }
+            }
+        }
+    }
+}

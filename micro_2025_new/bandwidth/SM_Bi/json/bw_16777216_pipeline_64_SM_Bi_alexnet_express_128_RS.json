@@ -1,0 +1,178 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 64,
+        "num_vaults": 16,
+        "mini_batch_size": 1024,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/conv_nets/alexnet.csv",
+        "run_name": "bw_16777216",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/bandwidth/SM_Bi",
+        "booksim_network": "SM_Bi",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_SM_Bi_64_200.cfg",
+        "allreduce": "pipeline",
+        "verbose": false,
+        "collective": "RS",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 16777216,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 8,
+        "flits_per_packet": 17,
+        "radix": 5,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "RS",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "total_partial_trees": null,
+        "corner_partial_trees": 86,
+        "other_partial_trees": 86,
+        "corner_set": [
+            0,
+            7,
+            63,
+            56
+        ],
+        "other_pipeline_sets": [
+            [
+                1,
+                15,
+                62,
+                48
+            ],
+            [
+                2,
+                23,
+                61,
+                40
+            ],
+            [
+                3,
+                31,
+                60,
+                32
+            ],
+            [
+                4,
+                39,
+                59,
+                24
+            ],
+            [
+                5,
+                47,
+                58,
+                16
+            ],
+            [
+                6,
+                55,
+                57,
+                8
+            ],
+            [
+                9,
+                14,
+                54,
+                49
+            ],
+            [
+                10,
+                22,
+                53,
+                41
+            ],
+            [
+                11,
+                30,
+                52,
+                33
+            ],
+            [
+                12,
+                38,
+                51,
+                25
+            ],
+            [
+                13,
+                46,
+                50,
+                17
+            ],
+            [
+                18,
+                21,
+                45,
+                42
+            ],
+            [
+                19,
+                29,
+                44,
+                34
+            ],
+            [
+                20,
+                37,
+                43,
+                26
+            ],
+            [
+                27,
+                28,
+                36,
+                35
+            ]
+        ],
+        "remaining_multitree_set": null,
+        "multitree_message_for_pipeline": 256,
+        "nodes": 64,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/SM_Bi/SM_Bi_pipeline_64",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 1544249,
+            "allreduce": {
+                "total": 1544249,
+                "reduce_scatter": 1544234
+            }
+        },
+        "power": {
+            "network": {
+                "dynamic": 4.755634686200154,
+                "static": 37.56413001822169,
+                "total": 42.31976470442184,
+                "router": {
+                    "dynamic": 3.2360676303719513,
+                    "static": 37.117238723501686,
+                    "total": 40.353306353873634
+                },
+                "link": {
+                    "dynamic": 1.5195670558282028,
+                    "static": 0.4468912947200034,
+                    "total": 1.9664583505482063,
+                    "flits": 17684352
+                }
+            }
+        }
+    }
+}

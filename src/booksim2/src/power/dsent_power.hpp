@@ -5,6 +5,7 @@
 #include "config_utils.hpp"
 #include "flitchannel.hpp"
 #include "DSENT.h"
+#include <cstdint>
 
 class DSENTPower {
 

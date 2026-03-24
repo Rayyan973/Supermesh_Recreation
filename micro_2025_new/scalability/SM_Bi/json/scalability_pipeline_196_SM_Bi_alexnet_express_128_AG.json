@@ -1,0 +1,382 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 196,
+        "num_vaults": 16,
+        "mini_batch_size": 3136,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/conv_nets/alexnet.csv",
+        "run_name": "scalability",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/scalability/SM_Bi",
+        "booksim_network": "SM_Bi",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_SM_Bi_196_200.cfg",
+        "allreduce": "pipeline",
+        "verbose": false,
+        "collective": "AG",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 18816000,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 14,
+        "flits_per_packet": 17,
+        "radix": 5,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "AG",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "total_partial_trees": null,
+        "corner_partial_trees": 32,
+        "other_partial_trees": 32,
+        "corner_set": [
+            0,
+            13,
+            195,
+            182
+        ],
+        "other_pipeline_sets": [
+            [
+                1,
+                27,
+                194,
+                168
+            ],
+            [
+                2,
+                41,
+                193,
+                154
+            ],
+            [
+                3,
+                55,
+                192,
+                140
+            ],
+            [
+                4,
+                69,
+                191,
+                126
+            ],
+            [
+                5,
+                83,
+                190,
+                112
+            ],
+            [
+                6,
+                97,
+                189,
+                98
+            ],
+            [
+                7,
+                111,
+                188,
+                84
+            ],
+            [
+                8,
+                125,
+                187,
+                70
+            ],
+            [
+                9,
+                139,
+                186,
+                56
+            ],
+            [
+                10,
+                153,
+                185,
+                42
+            ],
+            [
+                11,
+                167,
+                184,
+                28
+            ],
+            [
+                12,
+                181,
+                183,
+                14
+            ],
+            [
+                15,
+                26,
+                180,
+                169
+            ],
+            [
+                16,
+                40,
+                179,
+                155
+            ],
+            [
+                17,
+                54,
+                178,
+                141
+            ],
+            [
+                18,
+                68,
+                177,
+                127
+            ],
+            [
+                19,
+                82,
+                176,
+                113
+            ],
+            [
+                20,
+                96,
+                175,
+                99
+            ],
+            [
+                21,
+                110,
+                174,
+                85
+            ],
+            [
+                22,
+                124,
+                173,
+                71
+            ],
+            [
+                23,
+                138,
+                172,
+                57
+            ],
+            [
+                24,
+                152,
+                171,
+                43
+            ],
+            [
+                25,
+                166,
+                170,
+                29
+            ],
+            [
+                30,
+                39,
+                165,
+                156
+            ],
+            [
+                31,
+                53,
+                164,
+                142
+            ],
+            [
+                32,
+                67,
+                163,
+                128
+            ],
+            [
+                33,
+                81,
+                162,
+                114
+            ],
+            [
+                34,
+                95,
+                161,
+                100
+            ],
+            [
+                35,
+                109,
+                160,
+                86
+            ],
+            [
+                36,
+                123,
+                159,
+                72
+            ],
+            [
+                37,
+                137,
+                158,
+                58
+            ],
+            [
+                38,
+                151,
+                157,
+                44
+            ],
+            [
+                45,
+                52,
+                150,
+                143
+            ],
+            [
+                46,
+                66,
+                149,
+                129
+            ],
+            [
+                47,
+                80,
+                148,
+                115
+            ],
+            [
+                48,
+                94,
+                147,
+                101
+            ],
+            [
+                49,
+                108,
+                146,
+                87
+            ],
+            [
+                50,
+                122,
+                145,
+                73
+            ],
+            [
+                51,
+                136,
+                144,
+                59
+            ],
+            [
+                60,
+                65,
+                135,
+                130
+            ],
+            [
+                61,
+                79,
+                134,
+                116
+            ],
+            [
+                62,
+                93,
+                133,
+                102
+            ],
+            [
+                63,
+                107,
+                132,
+                88
+            ],
+            [
+                64,
+                121,
+                131,
+                74
+            ],
+            [
+                75,
+                78,
+                120,
+                117
+            ],
+            [
+                76,
+                92,
+                119,
+                103
+            ],
+            [
+                77,
+                106,
+                118,
+                89
+            ],
+            [
+                90,
+                91,
+                105,
+                104
+            ]
+        ],
+        "remaining_multitree_set": null,
+        "multitree_message_for_pipeline": 94,
+        "nodes": 196,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/SM_Bi/SM_Bi_pipeline_196",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 2352928,
+            "allreduce": {
+                "total": 2352928,
+                "reduce_scatter": 0
+            },
+            "total_allgather_packets": 3669120,
+            "total_allgather_waiting_cycles": 44456006640,
+            "total_allgather_waiting_cycles_before": 1247500800,
+            "average_allgather_waiting_cycles": 12116,
+            "average_allgather_waiting_cycles_before": 340,
+            "average_allgather_waiting_cycles_total": 12456
+        },
+        "power": {
+            "network": {
+                "dynamic": 11.534424343651015,
+                "static": 115.04014818080437,
+                "total": 126.57457252445538,
+                "router": {
+                    "dynamic": 8.016792829864952,
+                    "static": 113.67154359072435,
+                    "total": 121.68833642058931
+                },
+                "link": {
+                    "dynamic": 3.517631513786062,
+                    "static": 1.3686045900800157,
+                    "total": 4.886236103866078,
+                    "flits": 62375040
+                }
+            }
+        }
+    }
+}

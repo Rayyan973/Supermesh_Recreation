@@ -7,6 +7,7 @@
 #include "network.hpp"
 #include "scaletrafficmanager.hpp"
 #include "dsent_power.hpp"
+#include <cstdint>
 
 #include <string>
 
