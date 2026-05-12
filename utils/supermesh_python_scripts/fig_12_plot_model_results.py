@@ -45,7 +45,9 @@ def get_training_time():
     training_time['bs_256_vaults_16_array_128']['vgg13'] = 715059
     training_time['bs_256_vaults_16_array_128']['vgg16'] = 843253
     training_time['bs_256_vaults_16_array_128']['vgg19'] = 971447
-    folder_path = '{}/micro_2025/models/compute'.format(os.environ['SIMHOME'])
+
+    folder_path = '{}/micro_2025_new/models/compute'.format(os.environ['SIMHOME'])
+
     models = ['alexnet', 'AlphaGoZero', 'NCF_recommendation', 'inceptionv4', 'densenet121', 'densenet161', 'densenet169',
               'densenet201', 'resnet50', 'resnet101', 'Resnet152', 'vgg16', 'vgg19', 'Transformer']
     # (bs, vaults, array)

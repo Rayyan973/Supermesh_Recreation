@@ -171,7 +171,7 @@ def main():
     figure, ax1 = plt.subplots(1, 1)
     vaults = 1
 
-    folder_path = '{}/micro_2025/llm_models'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/llm_models'.format(os.environ['SIMHOME'])
     schemes = ['TTO', '$SM_{Bi}$', '$SM_{Alter}$']
     names = ['tto', 'sm_bi', 'sm_alter']
     folder_names = ['mesh', 'SM_Bi', 'SM_Alter']

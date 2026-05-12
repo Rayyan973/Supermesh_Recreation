@@ -17,7 +17,7 @@ markers_dict = {'tacos': 'D', 'multitree': 'X', 'sm_alter': 'o', 'sm_uni': '^',
                     'tto': '*', 'sm_bi': 'v', 'mesh': 'X'}
 
 def draw_graph(ax, schemes, names, folder_names, ldata, xlabels, total_nodes, y_lim = None):
-    folder_path = '{}/micro_2025/a2a/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/a2a/bandwidth'.format(os.environ['SIMHOME'])
     gbps = {}
     comm_cycles = {}
 

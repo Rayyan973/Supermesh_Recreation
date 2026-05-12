@@ -244,7 +244,7 @@ def main():
             figure, ax1 = plt.subplots(1, 2)
             total_nodes = 64
 
-            folder_path = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+            folder_path = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
             schemes = ['Mesh', '$SM_{Bi}$', '$SM_{Alter}$']
             names = ['mesh', 'sm_bi', 'sm_alter']
             folder_names = ['mesh', 'SM_Bi', 'SM_Alter']
@@ -261,7 +261,7 @@ def main():
             figure, ax1 = plt.subplots(1, 1)
             total_nodes = 64
 
-            folder_path = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+            folder_path = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
             schemes = ['Mesh', 'CMesh', 'DB', 'Kite(S)', 'Kite(M)', 'FT', '$SM_{Alter}$', '$SM_{Bi}$']
             names = ['mesh', 'cmesh', 'dbutterfly', 'kite', 'kite_medium', 'folded_torus', 'sm_bi', 'sm_alter']
             folder_names = ['mesh', 'cmesh', 'dbutterfly', 'kite', 'kite_medium', 'folded_torus', 'SM_Bi', 'SM_Alter']

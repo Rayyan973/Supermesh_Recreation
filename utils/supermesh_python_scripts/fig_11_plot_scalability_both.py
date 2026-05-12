@@ -24,7 +24,7 @@ def plot_allreduce(ax, nodes, names, schemes, folder_names, xlim, ylim, xlabel, 
         linestyles.append('-')
         markers.append(markers_dict[name])
 
-    folder_path = '{}/micro_2025/scalability'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/scalability'.format(os.environ['SIMHOME'])
     algorithmic_scalability = {}
     cycles = np.zeros(
         (int(len(schemes)), int(len(nodes))), dtype=np.float64)
