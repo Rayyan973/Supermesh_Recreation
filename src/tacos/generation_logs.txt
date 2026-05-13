@@ -1,0 +1,1360 @@
+root@235828c14651:/app/tacos# ./generate_required_results.sh
+[generate_required_results] Compiling TACOS...
+-- The C compiler identification is GNU 13.3.0
+-- The CXX compiler identification is GNU 13.3.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Configuring done (0.5s)
+-- Generating done (0.0s)
+-- Build files have been written to: /app/tacos/build
+[  1%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/contrib/graphbuilder.cpp.o
+[  2%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/depthguard.cpp.o
+[  4%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/contrib/graphbuilderadapter.cpp.o
+[  5%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/binary.cpp.o
+[  8%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/directives.cpp.o
+[ 13%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitter.cpp.o
+[ 13%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emit.cpp.o
+[ 14%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitterstate.cpp.o
+[ 10%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/convert.cpp.o
+[ 10%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitfromevents.cpp.o
+[ 15%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/emitterutils.cpp.o
+[ 18%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/exceptions.cpp.o
+[ 18%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/memory.cpp.o
+[ 20%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/exp.cpp.o
+[ 23%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/nodebuilder.cpp.o
+[ 23%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/node_data.cpp.o
+[ 24%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/node.cpp.o
+[ 26%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/nodeevents.cpp.o
+[ 27%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/ostream_wrapper.cpp.o
+[ 28%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/null.cpp.o
+[ 31%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/parser.cpp.o
+[ 31%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/parse.cpp.o
+[ 33%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scanscalar.cpp.o
+[ 34%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scantag.cpp.o
+[ 36%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scanner.cpp.o
+[ 37%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/regex_yaml.cpp.o
+[ 39%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/scantoken.cpp.o
+[ 40%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/simplekey.cpp.o
+[ 42%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/singledocparser.cpp.o
+[ 43%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/stream.cpp.o
+[ 44%] Building CXX object yaml-cpp/CMakeFiles/yaml-cpp.dir/src/tag.cpp.o
+[ 46%] Linking CXX static library libyaml-cpp.a
+[ 46%] Built target yaml-cpp
+[ 47%] Building CXX object yaml-cpp/util/CMakeFiles/yaml-cpp-sandbox.dir/sandbox.cpp.o
+[ 49%] Building CXX object yaml-cpp/util/CMakeFiles/yaml-cpp-read.dir/read.cpp.o
+[ 50%] Building CXX object CMakeFiles/tacos.dir/src/collective/Collective.cpp.o
+[ 52%] Building CXX object CMakeFiles/tacos.dir/src/collective/all_gather.cpp.o
+[ 53%] Building CXX object CMakeFiles/tacos.dir/libs/chakra/schema/protobuf/et_def.pb.cc.o
+[ 59%] Building CXX object CMakeFiles/tacos.dir/libs/chakra/src/third_party/utils/protoio.cc.o
+[ 59%] Building CXX object CMakeFiles/tacos.dir/src/event-queue/timer.cpp.o
+[ 59%] Building CXX object CMakeFiles/tacos.dir/src/event-queue/event_queue.cpp.o
+[ 59%] Building CXX object yaml-cpp/util/CMakeFiles/yaml-cpp-parse.dir/parse.cpp.o
+[ 60%] Building CXX object CMakeFiles/tacos.dir/src/synthesizer/synthesizer.cpp.o
+[ 62%] Building CXX object CMakeFiles/tacos.dir/src/synthesizer/time_expanded_network.cpp.o
+[ 65%] Building CXX object CMakeFiles/tacos.dir/src/topology/butterfly.cpp.o
+[ 65%] Building CXX object CMakeFiles/tacos.dir/src/topology/cmesh.cpp.o
+[ 68%] Building CXX object CMakeFiles/tacos.dir/src/topology/hypercube_3d.cpp.o
+[ 68%] Building CXX object CMakeFiles/tacos.dir/src/topology/folded_torus.cpp.o
+[ 69%] Building CXX object CMakeFiles/tacos.dir/src/topology/kite.cpp.o
+[ 71%] Building CXX object CMakeFiles/tacos.dir/src/topology/partial_sm_alter_even_2d.cpp.o
+[ 72%] Building CXX object CMakeFiles/tacos.dir/src/topology/mesh_2d.cpp.o
+[ 73%] Building CXX object CMakeFiles/tacos.dir/src/topology/partial_sm_bi_2d.cpp.o
+[ 76%] Building CXX object CMakeFiles/tacos.dir/src/topology/sm_alter_even_2d.cpp.o
+[ 75%] Building CXX object CMakeFiles/tacos.dir/src/topology/kite_medium.cpp.o
+[ 78%] Building CXX object CMakeFiles/tacos.dir/src/topology/sm_alter_odd_2d.cpp.o
+[ 81%] Building CXX object CMakeFiles/tacos.dir/src/topology/topology.cpp.o
+[ 81%] Building CXX object CMakeFiles/tacos.dir/src/topology/sm_bi_2d.cpp.o
+[ 84%] Building CXX object CMakeFiles/tacos.dir/src/topology/sm_uni_2d_rs.cpp.o
+[ 84%] Building CXX object CMakeFiles/tacos.dir/src/topology/torus_2d.cpp.o
+[ 85%] Building CXX object CMakeFiles/tacos.dir/src/topology/sm_uni_2d.cpp.o
+[ 86%] Building CXX object CMakeFiles/tacos.dir/src/topology/torus_3d.cpp.o
+[ 88%] Building CXX object CMakeFiles/tacos.dir/src/writer/csv_writer.cpp.o
+[ 89%] Building CXX object CMakeFiles/tacos.dir/src/writer/npu_result.cpp.o
+[ 91%] Building CXX object CMakeFiles/tacos.dir/src/writer/synthesis_result.cpp.o
+[ 92%] Building CXX object CMakeFiles/tacos.dir/src/writer/writer.cpp.o
+[ 94%] Building CXX object CMakeFiles/tacos.dir/src/main.cpp.o
+[ 95%] Linking CXX executable parse
+[ 95%] Built target yaml-cpp-parse
+[ 97%] Linking CXX executable read
+[ 97%] Built target yaml-cpp-read
+[ 98%] Linking CXX executable sandbox
+[ 98%] Built target yaml-cpp-sandbox
+[100%] Linking CXX executable bin/tacos
+[100%] Built target tacos
+[generate_required_results] Running 49 TACOS jobs...
+[run ] topology=mesh nodes=9
+[TACOS]
+
+0.00 0.00
+0.00 0.00
+0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 9
+
+[Collective Information]
+        - Chunks Count: 36
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 4652.55 us (0.00 s)
+        - Synthesized Collective Time: 175781250 ps (175.78 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_9_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=16
+[TACOS]
+
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 16981.79 us (0.02 s)
+        - Synthesized Collective Time: 312500000 ps (312.50 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=25
+[TACOS]
+
+0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 25
+
+[Collective Information]
+        - Chunks Count: 100
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 43866.20 us (0.04 s)
+        - Synthesized Collective Time: 488281250 ps (488.28 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_25_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=36
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 36
+
+[Collective Information]
+        - Chunks Count: 144
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 124426.99 us (0.12 s)
+        - Synthesized Collective Time: 703125000 ps (703.12 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_36_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=49
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 49
+
+[Collective Information]
+        - Chunks Count: 196
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 350999.73 us (0.35 s)
+        - Synthesized Collective Time: 957031250 ps (957.03 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_49_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=64
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 64
+
+[Collective Information]
+        - Chunks Count: 256
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 945874.17 us (0.95 s)
+        - Synthesized Collective Time: 1250000000 ps (1250.00 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_64_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=81
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 81
+
+[Collective Information]
+        - Chunks Count: 324
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 2386405.98 us (2.39 s)
+        - Synthesized Collective Time: 1582031250 ps (1582.03 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_81_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=100
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 100
+
+[Collective Information]
+        - Chunks Count: 400
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 5530930.24 us (5.53 s)
+        - Synthesized Collective Time: 1953125000 ps (1953.12 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_100_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=121
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 121
+
+[Collective Information]
+        - Chunks Count: 484
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 11907767.69 us (11.91 s)
+        - Synthesized Collective Time: 2363281250 ps (2363.28 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_121_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=144
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 144
+
+[Collective Information]
+        - Chunks Count: 576
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 25049667.89 us (25.05 s)
+        - Synthesized Collective Time: 2812500000 ps (2812.50 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_144_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=169
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 169
+
+[Collective Information]
+        - Chunks Count: 676
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 49469135.44 us (49.47 s)
+        - Synthesized Collective Time: 3300781250 ps (3300.78 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_169_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=196
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 196
+
+[Collective Information]
+        - Chunks Count: 784
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 85347872.77 us (85.35 s)
+        - Synthesized Collective Time: 3828125000 ps (3828.12 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_196_mesh.csv
+
+[TACOS] Done!
+[run ] topology=mesh nodes=225
+[TACOS]
+
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+        - Topology: mesh
+        - NPUs Count: 225
+
+[Collective Information]
+        - Chunks Count: 900
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+^C
+root@235828c14651:/app/tacos# ./generate_required_results.sh --jobs 6
+[generate_required_results] Compiling TACOS...
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /app/tacos/build
+[ 46%] Built target yaml-cpp
+[ 49%] Built target yaml-cpp-parse
+[ 52%] Built target yaml-cpp-sandbox
+[ 55%] Built target yaml-cpp-read
+[ 56%] Building CXX object CMakeFiles/tacos.dir/libs/chakra/schema/protobuf/et_def.pb.cc.o
+[ 57%] Linking CXX executable bin/tacos
+[100%] Built target tacos
+[generate_required_results] Running 49 TACOS jobs with max parallelism=6...
+[skip] /app/tacos/results/tacos_9_mesh.txt already exists
+[skip] /app/tacos/results/tacos_16_mesh.txt already exists
+[skip] /app/tacos/results/tacos_25_mesh.txt already exists
+[skip] /app/tacos/results/tacos_36_mesh.txt already exists
+[skip] /app/tacos/results/tacos_49_mesh.txt already exists
+[skip] /app/tacos/results/tacos_64_mesh.txt already exists
+[skip] /app/tacos/results/tacos_81_mesh.txt already exists
+[skip] /app/tacos/results/tacos_100_mesh.txt already exists
+[skip] /app/tacos/results/tacos_121_mesh.txt already exists
+[skip] /app/tacos/results/tacos_144_mesh.txt already exists
+[skip] /app/tacos/results/tacos_169_mesh.txt already exists
+[skip] /app/tacos/results/tacos_196_mesh.txt already exists
+[skip] /app/tacos/results/tacos_225_mesh.txt already exists
+[run ] topology=mesh nodes=256
+[run ] topology=sm_bi nodes=9
+[run ] topology=sm_bi nodes=16
+[run ] topology=sm_bi nodes=25
+[run ] topology=sm_bi nodes=36
+[run ] topology=sm_bi nodes=49
+[TACOS]
+
+[TACOS]
+[TACOS]
+
+
+[Topology Information]
+        - Topology: sm_bi
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 9
+
+        - NPUs Count: 25
+
+[TACOS]
+
+[TACOS]
+[Collective Information]
+
+[Topology Information]
+        - Chunks Count: 36
+        - Topology: sm_bi
+        - Chunk Size: 1048576 B (1 MB)
+
+        - NPUs Count: 16
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 36
+
+[Synthesis Process]
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 49
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Collective Information]
+        - Chunks Count: 100
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00 0.00
+[Topology Information]
+[Synthesis Process]
+        - Topology: mesh
+        - NPUs Count: 256
+
+[Collective Information]
+        - Chunks Count: 144
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+[Collective Information]
+        - Chunks Count: 196
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 6728.59 us (0.01 s)
+        - Synthesized Collective Time: 87890618 ps (87.89 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_9_sm_bi.csv
+
+[TACOS] Done!
+[run ] topology=sm_bi nodes=64
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 64
+
+[Collective Information]
+        - Chunks Count: 256
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 20786.56 us (0.02 s)
+        - Synthesized Collective Time: 156249984 ps (156.25 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_sm_bi.csv
+
+[TACOS] Done!
+[run ] topology=sm_bi nodes=81
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 81
+
+[Collective Information]
+        - Chunks Count: 324
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+[Collective Information]
+        - Chunks Count: 1024
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 150033.50 us (0.15 s)
+        - Synthesized Collective Time: 244140600 ps (244.14 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_25_sm_bi.csv
+
+[TACOS] Done!
+[run ] topology=sm_bi nodes=100
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 100
+
+[Collective Information]
+        - Chunks Count: 400
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 793050.26 us (0.79 s)
+        - Synthesized Collective Time: 351562464 ps (351.56 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_36_sm_bi.csv
+
+[TACOS] Done!
+[run ] topology=sm_bi nodes=121
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 121
+
+[Collective Information]
+        - Chunks Count: 484
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 3568842.69 us (3.57 s)
+        - Synthesized Collective Time: 478515576 ps (478.52 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_49_sm_bi.csv
+
+[TACOS] Done!
+[run ] topology=sm_bi nodes=144
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 144
+
+[Collective Information]
+        - Chunks Count: 576
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 13243831.90 us (13.24 s)
+        - Synthesized Collective Time: 624999936 ps (625.00 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_64_sm_bi.csv
+
+[TACOS] Done!
+[run ] topology=sm_bi nodes=169
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 169
+
+[Collective Information]
+        - Chunks Count: 676
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+^C
+root@235828c14651:/app/tacos# ./generate_required_results.sh --jobs 8
+[generate_required_results] Compiling TACOS...
+-- Configuring done (0.0s)
+-- Generating done (0.0s)
+-- Build files have been written to: /app/tacos/build
+[ 46%] Built target yaml-cpp
+[ 49%] Built target yaml-cpp-sandbox
+[ 52%] Built target yaml-cpp-parse
+[ 55%] Built target yaml-cpp-read
+[ 56%] Building CXX object CMakeFiles/tacos.dir/libs/chakra/schema/protobuf/et_def.pb.cc.o
+[ 57%] Linking CXX executable bin/tacos
+[100%] Built target tacos
+[generate_required_results] Running 49 TACOS jobs with max parallelism=8...
+[skip] /app/tacos/results/tacos_9_mesh.txt already exists
+[skip] /app/tacos/results/tacos_16_mesh.txt already exists
+[skip] /app/tacos/results/tacos_25_mesh.txt already exists
+[skip] /app/tacos/results/tacos_36_mesh.txt already exists
+[skip] /app/tacos/results/tacos_49_mesh.txt already exists
+[skip] /app/tacos/results/tacos_64_mesh.txt already exists
+[skip] /app/tacos/results/tacos_81_mesh.txt already exists
+[skip] /app/tacos/results/tacos_100_mesh.txt already exists
+[skip] /app/tacos/results/tacos_121_mesh.txt already exists
+[skip] /app/tacos/results/tacos_144_mesh.txt already exists
+[skip] /app/tacos/results/tacos_169_mesh.txt already exists
+[skip] /app/tacos/results/tacos_196_mesh.txt already exists
+[skip] /app/tacos/results/tacos_225_mesh.txt already exists
+[skip] /app/tacos/results/tacos_256_mesh.txt already exists
+[skip] /app/tacos/results/tacos_9_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_16_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_25_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_36_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_49_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_64_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_81_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_100_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_121_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_144_sm_bi.txt already exists
+[skip] /app/tacos/results/tacos_169_sm_bi.txt already exists
+[run ] topology=sm_bi nodes=196
+[run ] topology=sm_bi nodes=225
+[run ] topology=sm_bi nodes=256
+[run ] topology=sm_alter nodes=9
+[run ] topology=sm_alter nodes=16
+[run ] topology=sm_alter nodes=25
+[run ] topology=sm_alter nodes=36
+[run ] topology=sm_alter nodes=49
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 36
+
+[TACOS]
+[TACOS]
+
+
+[TACOS]
+
+[Synthesis Process]
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 9
+
+[Collective Information]
+        - Chunks Count: 36
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 25
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 196
+
+[Collective Information]
+        - Chunks Count: 144
+        - Chunk Size: 1048576 B (1 MB)
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 225
+
+[Collective Information]
+        - Chunks Count: 100
+        - Chunk Size: 1048576 B (1 MB)
+
+[Topology Information]
+        - Topology: sm_bi
+        - NPUs Count: 256
+
+[Synthesis Process]
+[Synthesis Process]
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 49
+
+[Collective Information]
+        - Chunks Count: 196
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 8305.45 us (0.01 s)
+        - Synthesized Collective Time: 166015624 ps (166.02 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_9_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=64
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 64
+
+[Collective Information]
+        - Chunks Count: 256
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+[Collective Information]
+        - Chunks Count: 784
+        - Chunk Size: 1048576 B (1 MB)
+
+
+[Synthesis Result]
+        - Time to solve: 31856.49 us (0.03 s)
+        - Synthesized Collective Time: 166015625 ps (166.02 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=81
+[Collective Information]
+        - Chunks Count: 900
+        - Chunk Size: 1048576 B (1 MB)
+
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 81
+
+[Collective Information]
+        - Chunks Count: 324
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+[Synthesis Process]
+[Collective Information]
+        - Chunks Count: 1024
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 458761.46 us (0.46 s)
+        - Synthesized Collective Time: 478515624 ps (478.52 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_25_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=100
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 100
+
+[Collective Information]
+        - Chunks Count: 400
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 960703.34 us (0.96 s)
+        - Synthesized Collective Time: 371093750 ps (371.09 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_36_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=121
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 121
+
+[Collective Information]
+        - Chunks Count: 484
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 8739287.32 us (8.74 s)
+        - Synthesized Collective Time: 947265624 ps (947.27 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_49_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=144
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 144
+
+[Collective Information]
+        - Chunks Count: 576
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 48175135.20 us (48.18 s)
+        - Synthesized Collective Time: 791015624 ps (791.02 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_81_sm_bi.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 17452107.66 us (17.45 s)
+        - Synthesized Collective Time: 664062500 ps (664.06 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_64_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=169
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 169
+
+[Collective Information]
+        - Chunks Count: 676
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B
+[Synthesis Result]
+        - Time to solve: 115502411.04 us (115.50 s)
+        - Synthesized Collective Time: 1572265624 ps (1572.27 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_81_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=196
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 196
+
+[Collective Information]
+        - Chunks Count: 784
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 179095424.81 us (179.10 s)
+        - Synthesized Collective Time: 976562499 ps (976.56 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_100_sm_bi.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 197250513.19 us (197.25 s)
+        - Synthesized Collective Time: 1054687392 ps (1054.69 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_100_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=225
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 225
+
+[Collective Information]
+        - Chunks Count: 900
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 567504401.89 us (567.50 s)
+        - Synthesized Collective Time: 1181640504 ps (1181.64 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_121_sm_bi.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 615694069.85 us (615.69 s)
+        - Synthesized Collective Time: 5000000000 ps (5000.00 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_256_mesh.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 799386894.90 us (799.39 s)
+        - Synthesized Collective Time: 2353515624 ps (2353.52 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_121_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=sm_alter nodes=256
+[TACOS]
+
+[Topology Information]
+        - Topology: sm_alter
+        - NPUs Count: 256
+
+[Collective Information]
+        - Chunks Count: 1024
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[A^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B^[[B
+[Synthesis Result]
+        - Time to solve: 1280730374.28 us (1280.73 s)
+        - Synthesized Collective Time: 1484374848 ps (1484.37 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_144_sm_alter.csv
+
+[TACOS] Done!
+[run ] topology=folded_torus nodes=64
+[TACOS]
+
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+0.00 -1.00 -1.00 -1.00 -1.00 -1.00 0.00
+[Topology Information]
+        - Topology: folded_torus
+        - NPUs Count: 64
+
+[Collective Information]
+        - Chunks Count: 256
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 8368247.83 us (8.37 s)
+        - Synthesized Collective Time: 941938905 ps (941.94 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_64_folded_torus.csv
+
+[TACOS] Done!
+[run ] topology=cmesh nodes=16
+[TACOS]
+
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+[Topology Information]
+        - Topology: cmesh
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 17692.33 us (0.02 s)
+        - Synthesized Collective Time: 312500000 ps (312.50 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_cmesh.csv
+
+[TACOS] Done!
+[run ] topology=butterfly nodes=16
+[TACOS]
+
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+[Topology Information]
+        - Topology: butterfly
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 17795.84 us (0.02 s)
+        - Synthesized Collective Time: 312500000 ps (312.50 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_butterfly.csv
+
+[TACOS] Done!
+[run ] topology=kite nodes=16
+[TACOS]
+
+0.00 0.00 0.00
+-1.00 -1.00 -1.00
+-1.00 -1.00 -1.00
+0.00 0.00 0.00
+[Topology Information]
+        - Topology: kite
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 16038.37 us (0.02 s)
+        - Synthesized Collective Time: 214843750 ps (214.84 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_kite.csv
+
+[TACOS] Done!
+[run ] topology=kite_medium nodes=16
+[TACOS]
+
+0.00 -1.00 0.00
+0.00 -1.00 0.00
+0.00 -1.00 0.00
+0.00 -1.00 0.00
+[Topology Information]
+        - Topology: kite_medium
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 15399.32 us (0.02 s)
+        - Synthesized Collective Time: 166015625 ps (166.02 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_kite_medium.csv
+
+[TACOS] Done!
+[run ] topology=partial_sm_bi nodes=16
+[TACOS]
+
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+[Topology Information]
+        - Topology: partial_sm_bi
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 52390.38 us (0.05 s)
+        - Synthesized Collective Time: 205078125 ps (205.08 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_partial_sm_bi.csv
+
+[TACOS] Done!
+[run ] topology=partial_sm_alter nodes=16
+[TACOS]
+
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+0.00 0.00 0.00
+[Topology Information]
+        - Topology: partial_sm_alter
+        - NPUs Count: 16
+
+[Collective Information]
+        - Chunks Count: 64
+        - Chunk Size: 1048576 B (1 MB)
+
+[Synthesis Process]
+
+[Synthesis Result]
+        - Time to solve: 60030.88 us (0.06 s)
+        - Synthesized Collective Time: 205078124 ps (205.08 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_16_partial_sm_alter.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 1392320688.28 us (1392.32 s)
+        - Synthesized Collective Time: 1406249856 ps (1406.25 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_144_sm_bi.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 3393211989.82 us (3393.21 s)
+        - Synthesized Collective Time: 1650390624 ps (1650.39 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_169_sm_bi.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 4760472745.85 us (4760.47 s)
+        - Synthesized Collective Time: 3291015624 ps (3291.02 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_169_sm_alter.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 7186575482.67 us (7186.58 s)
+        - Synthesized Collective Time: 2021484375 ps (2021.48 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_196_sm_alter.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 8116146583.26 us (8116.15 s)
+        - Synthesized Collective Time: 1914062499 ps (1914.06 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_196_sm_bi.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 16801163817.61 us (16801.16 s)
+        - Synthesized Collective Time: 2197265400 ps (2197.27 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_225_sm_bi.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 21138699816.21 us (21138.70 s)
+        - Synthesized Collective Time: 4384765624 ps (4384.77 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_225_sm_alter.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 27581930265.14 us (27581.93 s)
+        - Synthesized Collective Time: 2656250000 ps (2656.25 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_256_sm_alter.csv
+
+[TACOS] Done!
+
+[Synthesis Result]
+        - Time to solve: 30846189931.97 us (30846.19 s)
+        - Synthesized Collective Time: 2500000000 ps (2500.00 us)
+
+[Synthesis Result Dump]
+        - CSV: stored at /app/tacos/results/tacos_256_sm_bi.csv
+
+[TACOS] Done!
+[generate_required_results] Done.
+./generate_required_results.sh: line 137: syntax error near unexpected token `fi'
+root@235828c14651:/app/tacos# exit
+exit
+(venv) rayyan@abhijit-Precision-3680:~/SuperMesh_AE/src/tacos$ nano generation_logs.txt

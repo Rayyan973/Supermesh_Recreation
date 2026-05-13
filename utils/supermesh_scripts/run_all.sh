@@ -27,7 +27,6 @@ if [ -f "$marker" ]; then
     continue
 fi
 
-echo "----------------------------------------"
 echo "[$count/$total] Running $script"
 echo "Start time: $(date)"
 
