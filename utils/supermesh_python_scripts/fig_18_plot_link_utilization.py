@@ -116,7 +116,7 @@ def main():
     plt.rcParams['font.size'] = 24
     figure, ax1 = plt.subplots(1, 3, sharex=True, sharey=True)
     dataSize = 134217728
-    folder_path = '{}/micro_2025/link_utl'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/link_utl'.format(os.environ['SIMHOME'])
 
     schemes = ['MultiTree', 'TTO', '$SM_{Alter}$', '$SM_{Bi}$']
     names = ['multitree', 'pipeline', 'sm_alter', 'sm_bi']

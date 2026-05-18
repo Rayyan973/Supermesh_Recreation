@@ -1,0 +1,463 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 225,
+        "num_vaults": 16,
+        "mini_batch_size": 3600,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/conv_nets/alexnet.csv",
+        "run_name": "scalability",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/scalability/SM_Alter",
+        "booksim_network": "SM_Alter",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_SM_Bi_225_200.cfg",
+        "allreduce": "pipeline",
+        "verbose": false,
+        "collective": "AG",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 21600000,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 15,
+        "flits_per_packet": 17,
+        "radix": 5,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "AG",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "total_partial_trees": null,
+        "corner_partial_trees": 32,
+        "other_partial_trees": 32,
+        "corner_set": [
+            0,
+            14,
+            224,
+            210
+        ],
+        "other_pipeline_sets": [
+            [
+                1,
+                29,
+                223
+            ],
+            [
+                195,
+                2,
+                44
+            ],
+            [
+                222,
+                180,
+                3
+            ],
+            [
+                59,
+                221,
+                165
+            ],
+            [
+                4,
+                74,
+                220
+            ],
+            [
+                150,
+                5,
+                89
+            ],
+            [
+                219,
+                135,
+                6
+            ],
+            [
+                104,
+                218,
+                120
+            ],
+            [
+                7,
+                119,
+                217
+            ],
+            [
+                105,
+                8,
+                134
+            ],
+            [
+                216,
+                90,
+                9
+            ],
+            [
+                149,
+                215,
+                75
+            ],
+            [
+                10,
+                164,
+                214
+            ],
+            [
+                60,
+                11,
+                179
+            ],
+            [
+                213,
+                45,
+                12
+            ],
+            [
+                194,
+                212,
+                30
+            ],
+            [
+                13,
+                209,
+                211
+            ],
+            [
+                15,
+                16,
+                28
+            ],
+            [
+                208,
+                196,
+                17
+            ],
+            [
+                43,
+                207,
+                181
+            ],
+            [
+                18,
+                58,
+                206
+            ],
+            [
+                166,
+                19,
+                73
+            ],
+            [
+                205,
+                151,
+                20
+            ],
+            [
+                88,
+                204,
+                136
+            ],
+            [
+                21,
+                103,
+                203
+            ],
+            [
+                121,
+                22,
+                118
+            ],
+            [
+                202,
+                106,
+                23
+            ],
+            [
+                133,
+                201,
+                91
+            ],
+            [
+                24,
+                148,
+                200
+            ],
+            [
+                76,
+                25,
+                163
+            ],
+            [
+                199,
+                61,
+                26
+            ],
+            [
+                178,
+                198,
+                46
+            ],
+            [
+                27,
+                193,
+                197
+            ],
+            [
+                31,
+                32,
+                42
+            ],
+            [
+                192,
+                182,
+                33
+            ],
+            [
+                57,
+                191,
+                167
+            ],
+            [
+                34,
+                72,
+                190
+            ],
+            [
+                152,
+                35,
+                87
+            ],
+            [
+                189,
+                137,
+                36
+            ],
+            [
+                102,
+                188,
+                122
+            ],
+            [
+                37,
+                117,
+                187
+            ],
+            [
+                107,
+                38,
+                132
+            ],
+            [
+                186,
+                92,
+                39
+            ],
+            [
+                147,
+                185,
+                77
+            ],
+            [
+                40,
+                162,
+                184
+            ],
+            [
+                62,
+                41,
+                177
+            ],
+            [
+                183,
+                47,
+                48
+            ],
+            [
+                56,
+                176,
+                168
+            ],
+            [
+                49,
+                71,
+                175
+            ],
+            [
+                153,
+                50,
+                86
+            ],
+            [
+                174,
+                138,
+                51
+            ],
+            [
+                101,
+                173,
+                123
+            ],
+            [
+                52,
+                116,
+                172
+            ],
+            [
+                108,
+                53,
+                131
+            ],
+            [
+                171,
+                93,
+                54
+            ],
+            [
+                146,
+                170,
+                78
+            ],
+            [
+                55,
+                161,
+                169
+            ],
+            [
+                63,
+                64,
+                70
+            ],
+            [
+                160,
+                154,
+                65
+            ],
+            [
+                85,
+                159,
+                139
+            ],
+            [
+                66,
+                100,
+                158
+            ],
+            [
+                124,
+                67,
+                115
+            ],
+            [
+                157,
+                109,
+                68
+            ],
+            [
+                130,
+                156,
+                94
+            ],
+            [
+                69,
+                145,
+                155
+            ],
+            [
+                79,
+                80,
+                84
+            ],
+            [
+                144,
+                140,
+                81
+            ],
+            [
+                99,
+                143,
+                125
+            ],
+            [
+                82,
+                114,
+                142
+            ],
+            [
+                110,
+                83,
+                129
+            ],
+            [
+                141,
+                95,
+                96
+            ],
+            [
+                98,
+                128,
+                126
+            ],
+            [
+                97,
+                113,
+                127
+            ],
+            [
+                111,
+                112
+            ]
+        ],
+        "remaining_multitree_set": null,
+        "multitree_message_for_pipeline": 94,
+        "nodes": 225,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/SM_Alter/SM_Alter_pipeline_225",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 3879953,
+            "allreduce": {
+                "total": 3879953,
+                "reduce_scatter": 0
+            },
+            "total_allgather_packets": 4838400,
+            "total_allgather_waiting_cycles": 79376505426,
+            "total_allgather_waiting_cycles_before": 1645056000,
+            "average_allgather_waiting_cycles": 16405,
+            "average_allgather_waiting_cycles_before": 340,
+            "average_allgather_waiting_cycles_total": 16745
+        },
+        "power": {
+            "network": {
+                "dynamic": 9.973888433399951,
+                "static": 132.06139459531127,
+                "total": 142.03528302871123,
+                "router": {
+                    "dynamic": 7.160870875612451,
+                    "static": 130.49029238731123,
+                    "total": 137.6511632629237
+                },
+                "link": {
+                    "dynamic": 2.8130175577875,
+                    "static": 1.5711022080000367,
+                    "total": 4.384119765787537,
+                    "flits": 82252800
+                }
+            }
+        }
+    }
+}

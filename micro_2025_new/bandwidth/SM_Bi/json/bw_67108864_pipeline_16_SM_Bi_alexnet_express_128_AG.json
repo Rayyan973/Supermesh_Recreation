@@ -1,0 +1,112 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 16,
+        "num_vaults": 16,
+        "mini_batch_size": 256,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/conv_nets/alexnet.csv",
+        "run_name": "bw_67108864",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/bandwidth/SM_Bi",
+        "booksim_network": "SM_Bi",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_SM_Bi_16_200.cfg",
+        "allreduce": "pipeline",
+        "verbose": false,
+        "collective": "AG",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 67108864,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 4,
+        "flits_per_packet": 17,
+        "radix": 5,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "AG",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "total_partial_trees": null,
+        "corner_partial_trees": 1366,
+        "other_partial_trees": 1366,
+        "corner_set": [
+            0,
+            3,
+            15,
+            12
+        ],
+        "other_pipeline_sets": [
+            [
+                1,
+                7,
+                14,
+                8
+            ],
+            [
+                2,
+                11,
+                13,
+                4
+            ],
+            [
+                5,
+                6,
+                10,
+                9
+            ]
+        ],
+        "remaining_multitree_set": null,
+        "multitree_message_for_pipeline": 4096,
+        "nodes": 16,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/SM_Bi/SM_Bi_pipeline_16",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 5648154,
+            "allreduce": {
+                "total": 5648154,
+                "reduce_scatter": 0
+            },
+            "total_allgather_packets": 983520,
+            "total_allgather_waiting_cycles": 485368436691,
+            "total_allgather_waiting_cycles_before": 334396800,
+            "average_allgather_waiting_cycles": 493501,
+            "average_allgather_waiting_cycles_before": 340,
+            "average_allgather_waiting_cycles_total": 493841
+        },
+        "power": {
+            "network": {
+                "dynamic": 1.223339281643335,
+                "static": 9.391032504555431,
+                "total": 10.614371786198767,
+                "router": {
+                    "dynamic": 0.8305371467693314,
+                    "static": 9.27930968087543,
+                    "total": 10.109846827644763
+                },
+                "link": {
+                    "dynamic": 0.3928021348740036,
+                    "static": 0.11172282368000037,
+                    "total": 0.504524958554004,
+                    "flits": 16719840
+                }
+            }
+        }
+    }
+}

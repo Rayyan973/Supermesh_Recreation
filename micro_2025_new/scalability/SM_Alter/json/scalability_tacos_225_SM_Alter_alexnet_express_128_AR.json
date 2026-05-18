@@ -1,0 +1,82 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 225,
+        "num_vaults": 16,
+        "mini_batch_size": 3600,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/conv_nets/alexnet.csv",
+        "run_name": "scalability",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/scalability/SM_Alter",
+        "booksim_network": "SM_Alter",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_SM_Bi_225_200_v2.cfg",
+        "allreduce": "tacos",
+        "verbose": false,
+        "collective": "AR",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 21600000,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 15,
+        "flits_per_packet": 17,
+        "radix": 5,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "AR",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "tacos_total_message": 24,
+        "nodes": 225,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/SM_Alter/SM_Alter_tacos_225",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 6491825,
+            "allreduce": {
+                "total": 6491825,
+                "reduce_scatter": 3246147
+            },
+            "total_allgather_packets": 4838400,
+            "total_allgather_waiting_cycles": 775719474744,
+            "total_allgather_waiting_cycles_before": 17195570040,
+            "average_allgather_waiting_cycles": 160325,
+            "average_allgather_waiting_cycles_before": 3553,
+            "average_allgather_waiting_cycles_total": 163879
+        },
+        "power": {
+            "network": {
+                "dynamic": 11.439297615049126,
+                "static": 132.06139459531127,
+                "total": 143.5006922103604,
+                "router": {
+                    "dynamic": 8.076798766371416,
+                    "static": 130.49029238731123,
+                    "total": 138.56709115368264
+                },
+                "link": {
+                    "dynamic": 3.3624988486777094,
+                    "static": 1.5711022080000367,
+                    "total": 4.933601056677746,
+                    "flits": 164505600
+                }
+            }
+        }
+    }
+}

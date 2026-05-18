@@ -263,7 +263,7 @@ def main():
     plt.rcParams["figure.figsize"] = [10.00, 4.0]
     plt.rcParams["figure.autolayout"] = True
     figure, ax1 = plt.subplots(1, 2)
-    folder_path = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
 
     # folder_names = ['mesh', 'Partial_SM_Alter', 'Partial_SM_Alter', 'Partial_SM_Alter']
     # names = ['tacos_mesh', 'tacos', 'multitree', 'sm_alter']

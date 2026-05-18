@@ -217,8 +217,8 @@ def main():
     figure, ax1 = plt.subplots(1, 1)
     figure2, ax2 = plt.subplots(1, 1)
 
-    folder_path = '{}/micro_2025/motivation'.format(os.environ['SIMHOME'])
-    folder_path_2 = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/motivation'.format(os.environ['SIMHOME'])
+    folder_path_2 = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
     schemes = ['mesh', 'cmesh', 'dbutterfly', 'kite', 'kite_medium', 'folded_torus', 'sm_alter']
     names = ['mesh', 'cmesh', 'dbutterfly', 'kite', 'kite_medium', 'folded_torus', 'sm_alter']
     folder_names = ['mesh', 'cmesh', 'dbutterfly', 'kite', 'kite_medium', 'folded_torus', 'SM_Alter']

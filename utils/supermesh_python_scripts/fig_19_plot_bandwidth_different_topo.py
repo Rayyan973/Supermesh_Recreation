@@ -178,7 +178,7 @@ def main():
     plt.rcParams["figure.figsize"] = [7.00, 3.0]
     plt.rcParams["figure.autolayout"] = True
     figure, ax1 = plt.subplots(1, 1)
-    folder_path = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
     used_names = ['pipeline', 'tacos', 'tacos', 'tacos', 'tacos', 'tacos', 'pipeline', 'pipeline']
     draw_graph(ax1, schemes, names, folder_names, ldata, xlabels, folder_path, used_names, 'Mesh with TTO', colors_dict, marker_colors_dict, markers_dict)
 

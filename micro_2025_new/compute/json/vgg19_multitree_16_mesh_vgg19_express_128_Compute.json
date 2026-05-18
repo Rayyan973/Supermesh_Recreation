@@ -1,0 +1,95 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 16,
+        "num_vaults": 16,
+        "mini_batch_size": 256,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/CIFAR10_main_models/vgg19.csv",
+        "run_name": "vgg19",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/compute",
+        "booksim_network": "mesh",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_mesh_16_200.cfg",
+        "allreduce": "multitree",
+        "verbose": false,
+        "collective": "Compute",
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 0,
+        "bandwidth": 100,
+        "load_tree": true,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 4,
+        "flits_per_packet": 17,
+        "radix": 4,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "Compute",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "multitree_total_message": 2377,
+        "nodes": 16,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/mesh/mesh_multitree_16",
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 971447,
+            "training_by_layer": {
+                "18": 321900,
+                "17": 584299,
+                "16": 617322,
+                "15": 654441,
+                "14": 691560,
+                "13": 728679,
+                "12": 765798,
+                "11": 802920,
+                "10": 840042,
+                "9": 877164,
+                "8": 895854,
+                "7": 905360,
+                "6": 914866,
+                "5": 924372,
+                "4": 929270,
+                "3": 933720,
+                "2": 937322,
+                "1": 946748,
+                "0": 952436
+            },
+            "total": 971448,
+            "allreduce": {
+                "total": 1
+            }
+        },
+        "power": {
+            "network": {
+                "dynamic": NaN,
+                "static": 9.36868793981943,
+                "total": NaN,
+                "router": {
+                    "dynamic": NaN,
+                    "static": 9.27930968087543,
+                    "total": NaN
+                },
+                "link": {
+                    "dynamic": NaN,
+                    "static": 0.08937825894400027,
+                    "total": NaN,
+                    "flits": 0
+                }
+            }
+        }
+    }
+}

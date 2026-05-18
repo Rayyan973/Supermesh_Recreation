@@ -108,26 +108,26 @@
         "performance": {
             "training": 0,
             "training_by_layer": null,
-            "total": 11320189,
+            "total": 11320183,
             "allreduce": {
-                "total": 11320189,
-                "reduce_scatter": 11320174
+                "total": 11320183,
+                "reduce_scatter": 11320168
             }
         },
         "power": {
             "network": {
-                "dynamic": 2.834207543989847,
+                "dynamic": 2.8342088365708946,
                 "static": 21.129823135249698,
-                "total": 23.964030679239546,
+                "total": 23.964031971820592,
                 "router": {
-                    "dynamic": 1.9197700590731601,
+                    "dynamic": 1.9197708669779043,
                     "static": 20.8784467819697,
-                    "total": 22.79821684104286
+                    "total": 22.798217648947606
                 },
                 "link": {
-                    "dynamic": 0.9144374849166869,
+                    "dynamic": 0.9144379695929904,
                     "static": 0.2513763532799986,
-                    "total": 1.1658138381966854,
+                    "total": 1.165814322872989,
                     "flits": 78011640
                 }
             }

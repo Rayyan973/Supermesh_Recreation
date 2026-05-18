@@ -6,7 +6,7 @@ plt.rcParams['font.family'] = ['serif']
 plt.rcParams['font.size'] = 19
 
 def main(exp_type):
-    base_path = '{}/micro_2025/random_communication/'.format(os.environ['SIMHOME'])
+    base_path = '{}/micro_2025_new/random_communication/'.format(os.environ['SIMHOME'])
     if exp_type == 'tornado':
         results_dir = ["results_latency_mesh_tornado", "results_latency_sm_alter_tornado", "results_latency_sm_bi_tornado"]
     else:

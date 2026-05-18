@@ -84,7 +84,7 @@
                 "reduce_scatter": 28040
             },
             "total_allgather_packets": 3960,
-            "total_allgather_waiting_cycles": 20540040,
+            "total_allgather_waiting_cycles": 20538954,
             "total_allgather_waiting_cycles_before": 1346400,
             "average_allgather_waiting_cycles": 5186,
             "average_allgather_waiting_cycles_before": 340,

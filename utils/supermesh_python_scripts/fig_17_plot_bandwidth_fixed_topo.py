@@ -266,7 +266,7 @@ def main():
     plt.rcParams["figure.figsize"] = [12.00, 4.0]
     plt.rcParams["figure.autolayout"] = True
     figure, ax1 = plt.subplots(1, 2)
-    folder_path = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
 
     # folder_names = ['SM_Uni', 'SM_Uni', 'SM_Uni', 'SM_Uni']
     # names = ['tacos', 'multitree', 'teccl', 'sm_uni']

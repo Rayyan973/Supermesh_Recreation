@@ -78,32 +78,32 @@
         "performance": {
             "training": 0,
             "training_by_layer": null,
-            "total": 45100508,
+            "total": 45100504,
             "allreduce": {
-                "total": 45100508,
-                "reduce_scatter": 22550260
+                "total": 45100504,
+                "reduce_scatter": 22550258
             },
             "total_allgather_packets": 3932280,
-            "total_allgather_waiting_cycles": 17735314307952,
+            "total_allgather_waiting_cycles": 17736027388596,
             "total_allgather_waiting_cycles_before": 1336975200,
-            "average_allgather_waiting_cycles": 4510186,
+            "average_allgather_waiting_cycles": 4510367,
             "average_allgather_waiting_cycles_before": 340,
-            "average_allgather_waiting_cycles_total": 4510526
+            "average_allgather_waiting_cycles_total": 4510707
         },
         "power": {
             "network": {
-                "dynamic": 1.2248271501057915,
+                "dynamic": 1.2248272431468887,
                 "static": 9.36868793981943,
-                "total": 10.593515089925223,
+                "total": 10.59351518296632,
                 "router": {
-                    "dynamic": 0.831467112433264,
+                    "dynamic": 0.8314671705869434,
                     "static": 9.27930968087543,
-                    "total": 10.110776793308695
+                    "total": 10.110776851462374
                 },
                 "link": {
-                    "dynamic": 0.39336003767252753,
+                    "dynamic": 0.3933600725599452,
                     "static": 0.08937825894400027,
-                    "total": 0.4827382966165278,
+                    "total": 0.48273833150394546,
                     "flits": 133697520
                 }
             }
