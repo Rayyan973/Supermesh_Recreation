@@ -252,7 +252,7 @@ def main():
             legend = draw_energy_or_power(ax1[1], folder_path, schemes, total_nodes, names, folder_names, 'Normalized Energy', 'energy')
 
             labels = [] if legend is None else [str(x._text) for x in legend.texts]
-            handles = [] if legend is None else legend.legendHandles
+            handles = [] if legend is None else legend.legend_handles
             figure.legend(handles, labels, loc='upper center', ncol=4, bbox_to_anchor=(0.5, 1.06))
             figure.savefig('fig_14_data_size_power_energy_' + str(total_nodes) + '.pdf', bbox_inches='tight')
         elif exp_type == 'all_energy':
@@ -269,7 +269,7 @@ def main():
                                           'Normalized Energy', 'energy', exp_type)
 
             labels = [] if legend is None else [str(x._text) for x in legend.texts]
-            handles = [] if legend is None else legend.legendHandles
+            handles = [] if legend is None else legend.legend_handles
             figure.legend(handles, labels, loc='upper center', ncol=4, bbox_to_anchor=(0.5, 1.06))
             figure.savefig('fig_15_data_size_all_topo_energy_' + str(total_nodes) + '.pdf', bbox_inches='tight')
         else:

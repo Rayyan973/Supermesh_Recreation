@@ -179,7 +179,7 @@ def main():
 
     lines_labels = [ax1.get_legend_handles_labels()]
     labels = [] if legend is None else [str(x._text) for x in legend.texts]
-    handles = [] if legend is None else legend.legendHandles
+    handles = [] if legend is None else legend.legend_handles
     handles.append(lines_labels[0][0][0])
     labels.append(lines_labels[0][1][0])
     figure.legend(handles, labels, loc='upper center', ncol=3, bbox_to_anchor=(0.5, 1.06))

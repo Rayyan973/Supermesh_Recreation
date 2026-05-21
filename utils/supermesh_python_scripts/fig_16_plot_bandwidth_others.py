@@ -119,7 +119,7 @@ def main():
     plt.rcParams["figure.figsize"] = [15.00, 4.0]
     plt.rcParams["figure.autolayout"] = True
     figure, ax1 = plt.subplots(1, 3)
-    folder_path = '{}/micro_2025/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/bandwidth'.format(os.environ['SIMHOME'])
 
     total_nodes = 16
     used_names = ['multitree', 'multitree', 'multitree']
