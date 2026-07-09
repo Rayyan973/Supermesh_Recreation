@@ -17,7 +17,7 @@ markers_dict = {'tacos': 'D', 'multitree': 'X', 'sm_alter': 'o', 'sm_uni': '^',
                     'tto': '*', 'sm_bi': 'v', 'mesh': 'X'}
 
 def draw_graph(ax, schemes, names, folder_names, ldata, xlabels, total_nodes, y_lim = None):
-    folder_path = '{}/micro_2025_new/a2a/bandwidth'.format(os.environ['SIMHOME'])
+    folder_path = '{}/micro_2025_new/a2a/bandwidth_booksim_7x7_v2'.format(os.environ['SIMHOME'])
     gbps = {}
     comm_cycles = {}
 
@@ -25,7 +25,7 @@ def draw_graph(ax, schemes, names, folder_names, ldata, xlabels, total_nodes, y_
         if name not in comm_cycles.keys():
             comm_cycles[name] = {}
             for d, data in enumerate(ldata):
-                filename = "%s/%s/json/bw_%d_teccl_%d_%s_1_ana.json" % (folder_path, folder_names[s], data, total_nodes, folder_names[s])
+                filename = "%s/%s/json/bw_%d_tacos_%d_%s_1_ana.json" % (folder_path, folder_names[s], data, total_nodes, folder_names[s])
                 if os.path.exists(filename):
                     with open(filename, 'r') as json_file:
                         sim = json.load(json_file)
@@ -64,7 +64,7 @@ def draw_graph(ax, schemes, names, folder_names, ldata, xlabels, total_nodes, y_
                 if speedup < lowest_speedup:
                     lowest_speedup = speedup
         # metrics[names[i]]['mesh'] = (lowest_speedup, highest_speedup)
-        print("Name " + names[i] + "Lowest speedup " + str(lowest_speedup) + " Highest speedup " + str(highest_speedup))
+        print("Name " + names[i] + " Lowest speedup " + str(lowest_speedup) + " Highest speedup " + str(highest_speedup))
 
     colors = []
     makercolors = []
@@ -104,6 +104,9 @@ def draw_graph(ax, schemes, names, folder_names, ldata, xlabels, total_nodes, y_
         ax.xaxis.set_label_coords(0.5, -0.15)
         hdls, lab = ax.get_legend_handles_labels()
 
+    # ax.text(0.5, 0.02, f"Lowest speedup {lowest_speedup:.2f} Highest speedup {highest_speedup:.2f}", ha='center', va='bottom')
+
+
 
 def main():
     # metrics = {'proposed': {}}
@@ -117,7 +120,7 @@ def main():
     plt.rcParams["figure.autolayout"] = True
     figure, ax1 = plt.subplots(1, 1)
 
-    total_nodes = 9
+    total_nodes = 49
     folder_names = ['mesh', 'SM_Alter', 'SM_Bi']
     draw_graph(ax1, schemes, names, folder_names, ldata, xlabels, total_nodes, y_lim=22)
 

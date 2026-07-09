@@ -1,0 +1,1538 @@
+{
+  "1-Epoch_Duration": 0.005,
+  "2-Expected_Epoch_Duration": 0.005,
+  "3-Epochs_Required": 10,
+  "4-Collective_Finish_Time": 0.05,
+  "5-Algo_Bandwidth": 180.0,
+  "7-Flows": [
+    "Chunk 3 from 4 traveled over 4->3 with volume 0.5 in epoch 0",
+    "Chunk 8 from 7 traveled over 7->8 with volume 1.0 in epoch 0",
+    "Chunk 0 from 3 traveled over 3->0 with volume 1.0 in epoch 0",
+    "Chunk 5 from 8 traveled over 8->5 with volume 1.0 in epoch 0",
+    "Chunk 7 from 4 traveled over 4->7 with volume 0.5 in epoch 0",
+    "Chunk 4 from 5 traveled over 5->4 with volume 0.5 in epoch 0",
+    "Chunk 6 from 7 traveled over 7->6 with volume 1.0 in epoch 0",
+    "Chunk 1 from 4 traveled over 4->1 with volume 0.5 in epoch 0",
+    "Chunk 6 from 3 traveled over 3->6 with volume 1.0 in epoch 0",
+    "Chunk 4 from 1 traveled over 1->4 with volume 0.5 in epoch 0",
+    "Chunk 1 from 0 traveled over 0->1 with volume 1.0 in epoch 0",
+    "Chunk 3 from 0 traveled over 0->3 with volume 1.0 in epoch 0",
+    "Chunk 3 from 6 traveled over 6->3 with volume 1.0 in epoch 0",
+    "Chunk 0 from 1 traveled over 1->0 with volume 1.0 in epoch 0",
+    "Chunk 5 from 4 traveled over 4->5 with volume 0.5 in epoch 0",
+    "Chunk 7 from 8 traveled over 8->7 with volume 1.0 in epoch 0",
+    "Chunk 5 from 2 traveled over 2->5 with volume 1.0 in epoch 0",
+    "Chunk 4 from 7 traveled over 7->4 with volume 0.5 in epoch 0",
+    "Chunk 7 from 6 traveled over 6->7 with volume 1.0 in epoch 0",
+    "Chunk 4 from 3 traveled over 3->4 with volume 0.5 in epoch 0",
+    "Chunk 2 from 1 traveled over 1->2 with volume 1.0 in epoch 0",
+    "Chunk 8 from 5 traveled over 5->8 with volume 1.0 in epoch 0",
+    "Chunk 1 from 2 traveled over 2->1 with volume 1.0 in epoch 0",
+    "Chunk 2 from 5 traveled over 5->2 with volume 1.0 in epoch 0",
+    "Chunk 0 from 6 traveled over 6->3 with volume 1.0 in epoch 1",
+    "Chunk 1 from 3 traveled over 3->0 with volume 1.0 in epoch 1",
+    "Chunk 1 from 4 traveled over 4->1 with volume 0.5 in epoch 1",
+    "Chunk 5 from 7 traveled over 7->8 with volume 1.0 in epoch 1",
+    "Chunk 7 from 3 traveled over 3->6 with volume 1.0 in epoch 1",
+    "Chunk 3 from 1 traveled over 1->0 with volume 1.0 in epoch 1",
+    "Chunk 4 from 3 traveled over 3->4 with volume 0.5 in epoch 1",
+    "Chunk 8 from 6 traveled over 6->7 with volume 1.0 in epoch 1",
+    "Chunk 5 from 1 traveled over 1->2 with volume 1.0 in epoch 1",
+    "Chunk 1 from 5 traveled over 5->2 with volume 1.0 in epoch 1",
+    "Chunk 7 from 4 traveled over 4->7 with volume 0.5 in epoch 1",
+    "Chunk 3 from 4 traveled over 4->3 with volume 0.5 in epoch 1",
+    "Chunk 6 from 0 traveled over 0->3 with volume 0.5 in epoch 1",
+    "Chunk 7 from 5 traveled over 5->8 with volume 1.0 in epoch 1",
+    "Chunk 4 from 7 traveled over 7->4 with volume 0.5 in epoch 1",
+    "Chunk 2 from 8 traveled over 8->5 with volume 1.0 in epoch 1",
+    "Chunk 4 from 1 traveled over 1->4 with volume 0.5 in epoch 1",
+    "Chunk 4 from 0 traveled over 0->1 with volume 0.5 in epoch 1",
+    "Chunk 4 from 0 traveled over 0->3 with volume 0.5 in epoch 1",
+    "Chunk 4 from 8 traveled over 8->7 with volume 0.5 in epoch 1",
+    "Chunk 8 from 2 traveled over 2->5 with volume 0.5 in epoch 1",
+    "Chunk 2 from 0 traveled over 0->1 with volume 0.5 in epoch 1",
+    "Chunk 4 from 2 traveled over 2->5 with volume 0.5 in epoch 1",
+    "Chunk 4 from 5 traveled over 5->4 with volume 0.5 in epoch 1",
+    "Chunk 6 from 8 traveled over 8->7 with volume 0.5 in epoch 1",
+    "Chunk 3 from 7 traveled over 7->6 with volume 1.0 in epoch 1",
+    "Chunk 0 from 2 traveled over 2->1 with volume 1.0 in epoch 1",
+    "Chunk 5 from 4 traveled over 4->5 with volume 0.5 in epoch 1",
+    "Chunk 8 from 6 traveled over 7->8 with volume 1.0 in epoch 2",
+    "Chunk 8 from 4 traveled over 4->5 with volume 0.5 in epoch 2",
+    "Chunk 0 from 6 traveled over 3->0 with volume 1.0 in epoch 2",
+    "Chunk 8 from 3 traveled over 3->6 with volume 0.5 in epoch 2",
+    "Chunk 7 from 3 traveled over 6->7 with volume 1.0 in epoch 2",
+    "Chunk 6 from 4 traveled over 4->3 with volume 0.5 in epoch 2",
+    "Chunk 3 from 7 traveled over 6->3 with volume 1.0 in epoch 2",
+    "Chunk 4 from 2 traveled over 5->4 with volume 0.5 in epoch 2",
+    "Chunk 0 from 2 traveled over 1->0 with volume 1.0 in epoch 2",
+    "Chunk 6 from 8 traveled over 7->6 with volume 0.5 in epoch 2",
+    "Chunk 8 from 1 traveled over 1->2 with volume 0.5 in epoch 2",
+    "Chunk 7 from 5 traveled over 8->7 with volume 1.0 in epoch 2",
+    "Chunk 6 from 5 traveled over 5->8 with volume 0.5 in epoch 2",
+    "Chunk 0 from 7 traveled over 7->6 with volume 0.5 in epoch 2",
+    "Chunk 5 from 7 traveled over 8->5 with volume 1.0 in epoch 2",
+    "Chunk 4 from 0 traveled over 3->4 with volume 0.5 in epoch 2",
+    "Chunk 8 from 2 traveled over 5->8 with volume 0.5 in epoch 2",
+    "Chunk 1 from 3 traveled over 0->1 with volume 1.0 in epoch 2",
+    "Chunk 2 from 4 traveled over 4->1 with volume 0.5 in epoch 2",
+    "Chunk 1 from 5 traveled over 2->1 with volume 1.0 in epoch 2",
+    "Chunk 4 from 8 traveled over 7->4 with volume 0.5 in epoch 2",
+    "Chunk 6 from 4 traveled over 4->7 with volume 0.5 in epoch 2",
+    "Chunk 4 from 0 traveled over 1->4 with volume 0.5 in epoch 2",
+    "Chunk 2 from 8 traveled over 5->2 with volume 1.0 in epoch 2",
+    "Chunk 3 from 1 traveled over 0->3 with volume 1.0 in epoch 2",
+    "Chunk 5 from 1 traveled over 2->5 with volume 1.0 in epoch 2",
+    "Chunk 2 from 0 traveled over 1->2 with volume 0.5 in epoch 2",
+    "Chunk 6 from 0 traveled over 3->6 with volume 0.5 in epoch 2",
+    "Chunk 2 from 0 traveled over 0->1 with volume 0.5 in epoch 3",
+    "Chunk 6 from 4 traveled over 7->6 with volume 0.5 in epoch 3",
+    "Chunk 8 from 1 traveled over 2->5 with volume 0.5 in epoch 3",
+    "Chunk 1 from 8 traveled over 8->5 with volume 0.5 in epoch 3",
+    "Chunk 7 from 1 traveled over 1->4 with volume 0.5 in epoch 3",
+    "Chunk 3 from 5 traveled over 5->4 with volume 0.5 in epoch 3",
+    "Chunk 6 from 8 traveled over 8->7 with volume 0.5 in epoch 3",
+    "Chunk 2 from 7 traveled over 7->8 with volume 1.0 in epoch 3",
+    "Chunk 3 from 2 traveled over 2->1 with volume 0.5 in epoch 3",
+    "Chunk 6 from 1 traveled over 1->0 with volume 1.0 in epoch 3",
+    "Chunk 5 from 0 traveled over 0->1 with volume 0.5 in epoch 3",
+    "Chunk 2 from 4 traveled over 1->2 with volume 0.5 in epoch 3",
+    "Chunk 2 from 3 traveled over 3->0 with volume 1.0 in epoch 3",
+    "Chunk 8 from 4 traveled over 4->7 with volume 0.5 in epoch 3",
+    "Chunk 2 from 4 traveled over 4->5 with volume 0.5 in epoch 3",
+    "Chunk 4 from 6 traveled over 6->7 with volume 0.5 in epoch 3",
+    "Chunk 0 from 7 traveled over 6->3 with volume 0.5 in epoch 3",
+    "Chunk 6 from 0 traveled over 0->3 with volume 0.5 in epoch 3",
+    "Chunk 0 from 7 traveled over 7->6 with volume 0.5 in epoch 3",
+    "Chunk 8 from 4 traveled over 5->8 with volume 0.5 in epoch 3",
+    "Chunk 6 from 5 traveled over 5->8 with volume 0.5 in epoch 3",
+    "Chunk 0 from 4 traveled over 4->1 with volume 0.5 in epoch 3",
+    "Chunk 8 from 3 traveled over 3->6 with volume 0.5 in epoch 3",
+    "Chunk 8 from 1 traveled over 1->2 with volume 0.5 in epoch 3",
+    "Chunk 6 from 5 traveled over 8->7 with volume 0.5 in epoch 3",
+    "Chunk 0 from 4 traveled over 4->3 with volume 0.5 in epoch 3",
+    "Chunk 7 from 0 traveled over 0->3 with volume 0.5 in epoch 3",
+    "Chunk 8 from 3 traveled over 6->7 with volume 0.5 in epoch 3",
+    "Chunk 1 from 7 traveled over 7->4 with volume 0.5 in epoch 3",
+    "Chunk 4 from 6 traveled over 6->3 with volume 0.5 in epoch 3",
+    "Chunk 8 from 2 traveled over 2->5 with volume 0.5 in epoch 3",
+    "Chunk 6 from 4 traveled over 3->6 with volume 0.5 in epoch 3",
+    "Chunk 4 from 8 traveled over 8->5 with volume 0.5 in epoch 3",
+    "Chunk 4 from 2 traveled over 2->1 with volume 0.5 in epoch 3",
+    "Chunk 0 from 5 traveled over 5->2 with volume 1.0 in epoch 3",
+    "Chunk 5 from 3 traveled over 3->4 with volume 0.5 in epoch 3",
+    "Chunk 8 from 4 traveled over 7->8 with volume 0.5 in epoch 4",
+    "Chunk 3 from 2 traveled over 1->0 with volume 0.5 in epoch 4",
+    "Chunk 1 from 7 traveled over 4->1 with volume 0.5 in epoch 4",
+    "Chunk 7 from 1 traveled over 4->7 with volume 0.5 in epoch 4",
+    "Chunk 0 from 7 traveled over 6->3 with volume 0.5 in epoch 4",
+    "Chunk 5 from 0 traveled over 1->2 with volume 0.5 in epoch 4",
+    "Chunk 0 from 4 traveled over 3->0 with volume 0.5 in epoch 4",
+    "Chunk 3 from 5 traveled over 4->3 with volume 0.5 in epoch 4",
+    "Chunk 2 from 7 traveled over 8->5 with volume 1.0 in epoch 4",
+    "Chunk 2 from 0 traveled over 1->2 with volume 0.5 in epoch 4",
+    "Chunk 5 from 6 traveled over 6->7 with volume 0.5 in epoch 4",
+    "Chunk 6 from 5 traveled over 7->6 with volume 0.5 in epoch 4",
+    "Chunk 8 from 3 traveled over 7->8 with volume 0.5 in epoch 4",
+    "Chunk 3 from 8 traveled over 8->7 with volume 0.5 in epoch 4",
+    "Chunk 1 from 8 traveled over 5->2 with volume 0.5 in epoch 4",
+    "Chunk 6 from 1 traveled over 0->3 with volume 1.0 in epoch 4",
+    "Chunk 0 from 4 traveled over 1->0 with volume 0.5 in epoch 4",
+    "Chunk 8 from 1 traveled over 5->8 with volume 0.5 in epoch 4",
+    "Chunk 7 from 0 traveled over 3->6 with volume 0.5 in epoch 4",
+    "Chunk 1 from 6 traveled over 6->3 with volume 0.5 in epoch 4",
+    "Chunk 4 from 2 traveled over 1->4 with volume 0.5 in epoch 4",
+    "Chunk 6 from 0 traveled over 3->6 with volume 0.5 in epoch 4",
+    "Chunk 5 from 3 traveled over 4->5 with volume 0.5 in epoch 4",
+    "Chunk 2 from 4 traveled over 5->2 with volume 0.5 in epoch 4",
+    "Chunk 4 from 6 traveled over 7->4 with volume 0.5 in epoch 4",
+    "Chunk 6 from 8 traveled over 7->6 with volume 0.5 in epoch 4",
+    "Chunk 8 from 1 traveled over 2->5 with volume 0.5 in epoch 4",
+    "Chunk 4 from 6 traveled over 3->4 with volume 0.5 in epoch 4",
+    "Chunk 8 from 3 traveled over 6->7 with volume 0.5 in epoch 4",
+    "Chunk 0 from 7 traveled over 3->0 with volume 0.5 in epoch 4",
+    "Chunk 2 from 3 traveled over 0->1 with volume 1.0 in epoch 4",
+    "Chunk 8 from 2 traveled over 5->8 with volume 0.5 in epoch 4",
+    "Chunk 0 from 5 traveled over 2->1 with volume 1.0 in epoch 4",
+    "Chunk 7 from 2 traveled over 2->5 with volume 0.5 in epoch 4",
+    "Chunk 6 from 5 traveled over 8->7 with volume 0.5 in epoch 4",
+    "Chunk 4 from 8 traveled over 5->4 with volume 0.5 in epoch 4",
+    "Chunk 7 from 0 traveled over 6->7 with volume 0.5 in epoch 5",
+    "Chunk 1 from 8 traveled over 8->5 with volume 0.5 in epoch 5",
+    "Chunk 6 from 1 traveled over 3->6 with volume 1.0 in epoch 5",
+    "Chunk 8 from 1 traveled over 5->8 with volume 0.5 in epoch 5",
+    "Chunk 3 from 2 traveled over 2->1 with volume 0.5 in epoch 5",
+    "Chunk 5 from 3 traveled over 3->4 with volume 0.5 in epoch 5",
+    "Chunk 7 from 2 traveled over 5->8 with volume 0.5 in epoch 5",
+    "Chunk 0 from 7 traveled over 3->0 with volume 0.5 in epoch 5",
+    "Chunk 3 from 8 traveled over 8->7 with volume 0.5 in epoch 5",
+    "Chunk 5 from 0 traveled over 2->5 with volume 0.5 in epoch 5",
+    "Chunk 3 from 5 traveled over 5->4 with volume 0.5 in epoch 5",
+    "Chunk 2 from 3 traveled over 1->2 with volume 1.0 in epoch 5",
+    "Chunk 3 from 8 traveled over 7->6 with volume 0.5 in epoch 5",
+    "Chunk 5 from 0 traveled over 0->1 with volume 0.5 in epoch 5",
+    "Chunk 7 from 0 traveled over 0->3 with volume 0.5 in epoch 5",
+    "Chunk 6 from 5 traveled over 7->6 with volume 0.5 in epoch 5",
+    "Chunk 0 from 8 traveled over 8->5 with volume 0.5 in epoch 5",
+    "Chunk 1 from 7 traveled over 7->4 with volume 0.5 in epoch 5",
+    "Chunk 2 from 7 traveled over 5->2 with volume 1.0 in epoch 5",
+    "Chunk 8 from 3 traveled over 7->8 with volume 0.5 in epoch 5",
+    "Chunk 0 from 5 traveled over 1->0 with volume 1.0 in epoch 5",
+    "Chunk 7 from 2 traveled over 2->5 with volume 0.5 in epoch 5",
+    "Chunk 1 from 8 traveled over 2->1 with volume 0.5 in epoch 5",
+    "Chunk 2 from 6 traveled over 6->3 with volume 0.5 in epoch 5",
+    "Chunk 1 from 6 traveled over 3->0 with volume 0.5 in epoch 5",
+    "Chunk 8 from 0 traveled over 0->1 with volume 0.5 in epoch 5",
+    "Chunk 1 from 6 traveled over 6->3 with volume 0.5 in epoch 5",
+    "Chunk 7 from 1 traveled over 1->4 with volume 0.5 in epoch 5",
+    "Chunk 3 from 2 traveled over 0->3 with volume 0.5 in epoch 5",
+    "Chunk 5 from 6 traveled over 6->7 with volume 0.5 in epoch 5",
+    "Chunk 0 from 8 traveled over 8->7 with volume 0.5 in epoch 5",
+    "Chunk 5 from 6 traveled over 7->8 with volume 0.5 in epoch 5",
+    "Chunk 5 from 0 traveled over 1->2 with volume 0.5 in epoch 6",
+    "Chunk 7 from 0 traveled over 3->6 with volume 0.5 in epoch 6",
+    "Chunk 7 from 2 traveled over 8->7 with volume 0.5 in epoch 6",
+    "Chunk 3 from 5 traveled over 4->3 with volume 0.5 in epoch 6",
+    "Chunk 5 from 6 traveled over 7->8 with volume 0.5 in epoch 6",
+    "Chunk 8 from 0 traveled over 1->2 with volume 0.5 in epoch 6",
+    "Chunk 1 from 7 traveled over 4->1 with volume 0.5 in epoch 6",
+    "Chunk 7 from 2 traveled over 5->8 with volume 0.5 in epoch 6",
+    "Chunk 6 from 2 traveled over 2->1 with volume 1.0 in epoch 6",
+    "Chunk 2 from 6 traveled over 3->0 with volume 0.5 in epoch 6",
+    "Chunk 1 from 8 traveled over 5->2 with volume 0.5 in epoch 6",
+    "Chunk 7 from 1 traveled over 4->7 with volume 0.5 in epoch 6",
+    "Chunk 0 from 8 traveled over 5->2 with volume 0.5 in epoch 6",
+    "Chunk 2 from 6 traveled over 6->7 with volume 0.5 in epoch 6",
+    "Chunk 0 from 8 traveled over 7->6 with volume 0.5 in epoch 6",
+    "Chunk 8 from 0 traveled over 0->1 with volume 0.5 in epoch 6",
+    "Chunk 5 from 3 traveled over 4->5 with volume 0.5 in epoch 6",
+    "Chunk 1 from 6 traveled over 3->0 with volume 0.5 in epoch 6",
+    "Chunk 3 from 8 traveled over 6->3 with volume 0.5 in epoch 6",
+    "Chunk 1 from 6 traveled over 0->1 with volume 0.5 in epoch 6",
+    "Chunk 3 from 2 traveled over 1->0 with volume 0.5 in epoch 6",
+    "Chunk 3 from 8 traveled over 7->6 with volume 0.5 in epoch 6",
+    "Chunk 5 from 6 traveled over 8->5 with volume 0.5 in epoch 6",
+    "Chunk 8 from 0 traveled over 2->5 with volume 0.5 in epoch 7",
+    "Chunk 3 from 2 traveled over 0->3 with volume 0.5 in epoch 7",
+    "Chunk 5 from 6 traveled over 8->5 with volume 0.5 in epoch 7",
+    "Chunk 6 from 2 traveled over 1->0 with volume 1.0 in epoch 7",
+    "Chunk 3 from 8 traveled over 6->3 with volume 0.5 in epoch 7",
+    "Chunk 5 from 0 traveled over 2->5 with volume 0.5 in epoch 7",
+    "Chunk 0 from 8 traveled over 2->1 with volume 0.5 in epoch 7",
+    "Chunk 2 from 6 traveled over 7->4 with volume 0.5 in epoch 7",
+    "Chunk 7 from 0 traveled over 6->7 with volume 0.5 in epoch 7",
+    "Chunk 0 from 8 traveled over 6->3 with volume 0.5 in epoch 7",
+    "Chunk 8 from 0 traveled over 1->4 with volume 0.5 in epoch 7",
+    "Chunk 2 from 6 traveled over 0->1 with volume 0.5 in epoch 7",
+    "Chunk 7 from 2 traveled over 8->7 with volume 0.5 in epoch 7",
+    "Chunk 1 from 6 traveled over 0->1 with volume 0.5 in epoch 7",
+    "Chunk 1 from 8 traveled over 2->1 with volume 0.5 in epoch 7",
+    "Chunk 0 from 8 traveled over 1->0 with volume 0.5 in epoch 8",
+    "Chunk 8 from 0 traveled over 5->8 with volume 0.5 in epoch 8",
+    "Chunk 0 from 8 traveled over 3->0 with volume 0.5 in epoch 8",
+    "Chunk 2 from 6 traveled over 1->2 with volume 0.5 in epoch 8",
+    "Chunk 6 from 2 traveled over 0->3 with volume 1.0 in epoch 8",
+    "Chunk 2 from 6 traveled over 4->1 with volume 0.5 in epoch 8",
+    "Chunk 8 from 0 traveled over 4->5 with volume 0.5 in epoch 8",
+    "Chunk 6 from 2 traveled over 3->6 with volume 1.0 in epoch 9",
+    "Chunk 2 from 6 traveled over 1->2 with volume 0.5 in epoch 9",
+    "Chunk 8 from 0 traveled over 5->8 with volume 0.5 in epoch 9"
+  ],
+  "8-Chunk paths": {
+    "Demand at 0 for chunk 0 from 1 met by epoch 0": [
+      [
+        [
+          0,
+          "1->0 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 0 for chunk 0 from 2 met by epoch 2": [
+      [
+        [
+          1,
+          "2->1 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "1->0 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 0 for chunk 0 from 3 met by epoch 0": [
+      [
+        [
+          0,
+          "3->0 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 0 for chunk 0 from 4 met by epoch 4": [
+      [
+        [
+          3,
+          "4->1 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "1->0 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          3,
+          "4->3 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "3->0 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 0 for chunk 0 from 5 met by epoch 5": [
+      [
+        [
+          3,
+          "5->2 with volume 1.0 in epoch 3"
+        ],
+        [
+          4,
+          "2->1 with volume 1.0 in epoch 4"
+        ],
+        [
+          5,
+          "1->0 with volume 1.0 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 0 for chunk 0 from 6 met by epoch 2": [
+      [
+        [
+          1,
+          "6->3 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "3->0 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 0 for chunk 0 from 7 met by epoch 5": [
+      [
+        [
+          2,
+          "7->6 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "6->3 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "3->0 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          3,
+          "7->6 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "6->3 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "3->0 with volume 0.5 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 0 for chunk 0 from 8 met by epoch 8": [
+      [
+        [
+          5,
+          "8->5 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "5->2 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "2->1 with volume 0.5 in epoch 7"
+        ],
+        [
+          8,
+          "1->0 with volume 0.5 in epoch 8"
+        ]
+      ],
+      [
+        [
+          5,
+          "8->7 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "7->6 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "6->3 with volume 0.5 in epoch 7"
+        ],
+        [
+          8,
+          "3->0 with volume 0.5 in epoch 8"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 0 met by epoch 0": [
+      [
+        [
+          0,
+          "0->1 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 2 met by epoch 0": [
+      [
+        [
+          0,
+          "2->1 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 3 met by epoch 2": [
+      [
+        [
+          1,
+          "3->0 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "0->1 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 4 met by epoch 1": [
+      [
+        [
+          0,
+          "4->1 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "4->1 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 5 met by epoch 2": [
+      [
+        [
+          1,
+          "5->2 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "2->1 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 6 met by epoch 7": [
+      [
+        [
+          4,
+          "6->3 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "3->0 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "0->1 with volume 0.5 in epoch 6"
+        ]
+      ],
+      [
+        [
+          5,
+          "6->3 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "3->0 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "0->1 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 7 met by epoch 6": [
+      [
+        [
+          3,
+          "7->4 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "4->1 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          5,
+          "7->4 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "4->1 with volume 0.5 in epoch 6"
+        ]
+      ]
+    ],
+    "Demand at 1 for chunk 1 from 8 met by epoch 7": [
+      [
+        [
+          3,
+          "8->5 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "5->2 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "2->1 with volume 0.5 in epoch 5"
+        ]
+      ],
+      [
+        [
+          5,
+          "8->5 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "5->2 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "2->1 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 0 met by epoch 4": [
+      [
+        [
+          1,
+          "0->1 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "1->2 with volume 0.5 in epoch 2"
+        ]
+      ],
+      [
+        [
+          3,
+          "0->1 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "1->2 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 1 met by epoch 0": [
+      [
+        [
+          0,
+          "1->2 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 3 met by epoch 5": [
+      [
+        [
+          3,
+          "3->0 with volume 1.0 in epoch 3"
+        ],
+        [
+          4,
+          "0->1 with volume 1.0 in epoch 4"
+        ],
+        [
+          5,
+          "1->2 with volume 1.0 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 4 met by epoch 4": [
+      [
+        [
+          2,
+          "4->1 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "1->2 with volume 0.5 in epoch 3"
+        ]
+      ],
+      [
+        [
+          3,
+          "4->5 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "5->2 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 5 met by epoch 0": [
+      [
+        [
+          0,
+          "5->2 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 6 met by epoch 9": [
+      [
+        [
+          5,
+          "6->3 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "3->0 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "0->1 with volume 0.5 in epoch 7"
+        ],
+        [
+          8,
+          "1->2 with volume 0.5 in epoch 8"
+        ]
+      ],
+      [
+        [
+          6,
+          "6->7 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "7->4 with volume 0.5 in epoch 7"
+        ],
+        [
+          8,
+          "4->1 with volume 0.5 in epoch 8"
+        ],
+        [
+          9,
+          "1->2 with volume 0.5 in epoch 9"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 7 met by epoch 5": [
+      [
+        [
+          3,
+          "7->8 with volume 1.0 in epoch 3"
+        ],
+        [
+          4,
+          "8->5 with volume 1.0 in epoch 4"
+        ],
+        [
+          5,
+          "5->2 with volume 1.0 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 2 for chunk 2 from 8 met by epoch 2": [
+      [
+        [
+          1,
+          "8->5 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "5->2 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 0 met by epoch 0": [
+      [
+        [
+          0,
+          "0->3 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 1 met by epoch 2": [
+      [
+        [
+          1,
+          "1->0 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "0->3 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 2 met by epoch 7": [
+      [
+        [
+          3,
+          "2->1 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "1->0 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "0->3 with volume 0.5 in epoch 5"
+        ]
+      ],
+      [
+        [
+          5,
+          "2->1 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "1->0 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "0->3 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 4 met by epoch 1": [
+      [
+        [
+          0,
+          "4->3 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "4->3 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 5 met by epoch 6": [
+      [
+        [
+          3,
+          "5->4 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "4->3 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          5,
+          "5->4 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "4->3 with volume 0.5 in epoch 6"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 6 met by epoch 0": [
+      [
+        [
+          0,
+          "6->3 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 7 met by epoch 2": [
+      [
+        [
+          1,
+          "7->6 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "6->3 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 3 for chunk 3 from 8 met by epoch 7": [
+      [
+        [
+          4,
+          "8->7 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "7->6 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "6->3 with volume 0.5 in epoch 6"
+        ]
+      ],
+      [
+        [
+          5,
+          "8->7 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "7->6 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "6->3 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 0 met by epoch 2": [
+      [
+        [
+          1,
+          "0->1 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "1->4 with volume 0.5 in epoch 2"
+        ]
+      ],
+      [
+        [
+          1,
+          "0->3 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "3->4 with volume 0.5 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 1 met by epoch 1": [
+      [
+        [
+          0,
+          "1->4 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "1->4 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 2 met by epoch 4": [
+      [
+        [
+          1,
+          "2->5 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "5->4 with volume 0.5 in epoch 2"
+        ]
+      ],
+      [
+        [
+          3,
+          "2->1 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "1->4 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 3 met by epoch 1": [
+      [
+        [
+          0,
+          "3->4 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "3->4 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 5 met by epoch 1": [
+      [
+        [
+          0,
+          "5->4 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "5->4 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 6 met by epoch 4": [
+      [
+        [
+          3,
+          "6->3 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "3->4 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          3,
+          "6->7 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "7->4 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 7 met by epoch 1": [
+      [
+        [
+          0,
+          "7->4 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "7->4 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 4 for chunk 4 from 8 met by epoch 4": [
+      [
+        [
+          1,
+          "8->7 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "7->4 with volume 0.5 in epoch 2"
+        ]
+      ],
+      [
+        [
+          3,
+          "8->5 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "5->4 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 0 met by epoch 7": [
+      [
+        [
+          3,
+          "0->1 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "1->2 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "2->5 with volume 0.5 in epoch 5"
+        ]
+      ],
+      [
+        [
+          5,
+          "0->1 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "1->2 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "2->5 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 1 met by epoch 2": [
+      [
+        [
+          1,
+          "1->2 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "2->5 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 2 met by epoch 0": [
+      [
+        [
+          0,
+          "2->5 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 3 met by epoch 6": [
+      [
+        [
+          3,
+          "3->4 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "4->5 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          5,
+          "3->4 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "4->5 with volume 0.5 in epoch 6"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 4 met by epoch 1": [
+      [
+        [
+          0,
+          "4->5 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "4->5 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 6 met by epoch 7": [
+      [
+        [
+          4,
+          "6->7 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "7->8 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "8->5 with volume 0.5 in epoch 6"
+        ]
+      ],
+      [
+        [
+          5,
+          "6->7 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "7->8 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "8->5 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 7 met by epoch 2": [
+      [
+        [
+          1,
+          "7->8 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "8->5 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 5 for chunk 5 from 8 met by epoch 0": [
+      [
+        [
+          0,
+          "8->5 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 0 met by epoch 4": [
+      [
+        [
+          1,
+          "0->3 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "3->6 with volume 0.5 in epoch 2"
+        ]
+      ],
+      [
+        [
+          3,
+          "0->3 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "3->6 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 1 met by epoch 5": [
+      [
+        [
+          3,
+          "1->0 with volume 1.0 in epoch 3"
+        ],
+        [
+          4,
+          "0->3 with volume 1.0 in epoch 4"
+        ],
+        [
+          5,
+          "3->6 with volume 1.0 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 2 met by epoch 9": [
+      [
+        [
+          6,
+          "2->1 with volume 1.0 in epoch 6"
+        ],
+        [
+          7,
+          "1->0 with volume 1.0 in epoch 7"
+        ],
+        [
+          8,
+          "0->3 with volume 1.0 in epoch 8"
+        ],
+        [
+          9,
+          "3->6 with volume 1.0 in epoch 9"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 3 met by epoch 0": [
+      [
+        [
+          0,
+          "3->6 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 4 met by epoch 3": [
+      [
+        [
+          2,
+          "4->3 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "3->6 with volume 0.5 in epoch 3"
+        ]
+      ],
+      [
+        [
+          2,
+          "4->7 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "7->6 with volume 0.5 in epoch 3"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 5 met by epoch 5": [
+      [
+        [
+          2,
+          "5->8 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "8->7 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "7->6 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          3,
+          "5->8 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "8->7 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "7->6 with volume 0.5 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 7 met by epoch 0": [
+      [
+        [
+          0,
+          "7->6 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 6 for chunk 6 from 8 met by epoch 4": [
+      [
+        [
+          1,
+          "8->7 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "7->6 with volume 0.5 in epoch 2"
+        ]
+      ],
+      [
+        [
+          3,
+          "8->7 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "7->6 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 0 met by epoch 7": [
+      [
+        [
+          3,
+          "0->3 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "3->6 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "6->7 with volume 0.5 in epoch 5"
+        ]
+      ],
+      [
+        [
+          5,
+          "0->3 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "3->6 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "6->7 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 1 met by epoch 6": [
+      [
+        [
+          3,
+          "1->4 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "4->7 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          5,
+          "1->4 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "4->7 with volume 0.5 in epoch 6"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 2 met by epoch 7": [
+      [
+        [
+          4,
+          "2->5 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "5->8 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "8->7 with volume 0.5 in epoch 6"
+        ]
+      ],
+      [
+        [
+          5,
+          "2->5 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "5->8 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "8->7 with volume 0.5 in epoch 7"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 3 met by epoch 2": [
+      [
+        [
+          1,
+          "3->6 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "6->7 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 4 met by epoch 1": [
+      [
+        [
+          0,
+          "4->7 with volume 0.5 in epoch 0"
+        ]
+      ],
+      [
+        [
+          1,
+          "4->7 with volume 0.5 in epoch 1"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 5 met by epoch 2": [
+      [
+        [
+          1,
+          "5->8 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "8->7 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 6 met by epoch 0": [
+      [
+        [
+          0,
+          "6->7 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 7 for chunk 7 from 8 met by epoch 0": [
+      [
+        [
+          0,
+          "8->7 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 0 met by epoch 9": [
+      [
+        [
+          5,
+          "0->1 with volume 0.5 in epoch 5"
+        ],
+        [
+          6,
+          "1->2 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "2->5 with volume 0.5 in epoch 7"
+        ],
+        [
+          8,
+          "5->8 with volume 0.5 in epoch 8"
+        ]
+      ],
+      [
+        [
+          6,
+          "0->1 with volume 0.5 in epoch 6"
+        ],
+        [
+          7,
+          "1->4 with volume 0.5 in epoch 7"
+        ],
+        [
+          8,
+          "4->5 with volume 0.5 in epoch 8"
+        ],
+        [
+          9,
+          "5->8 with volume 0.5 in epoch 9"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 1 met by epoch 5": [
+      [
+        [
+          2,
+          "1->2 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "2->5 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "5->8 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          3,
+          "1->2 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "2->5 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "5->8 with volume 0.5 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 2 met by epoch 4": [
+      [
+        [
+          1,
+          "2->5 with volume 0.5 in epoch 1"
+        ],
+        [
+          2,
+          "5->8 with volume 0.5 in epoch 2"
+        ]
+      ],
+      [
+        [
+          3,
+          "2->5 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "5->8 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 3 met by epoch 5": [
+      [
+        [
+          2,
+          "3->6 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "6->7 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "7->8 with volume 0.5 in epoch 4"
+        ]
+      ],
+      [
+        [
+          3,
+          "3->6 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "6->7 with volume 0.5 in epoch 4"
+        ],
+        [
+          5,
+          "7->8 with volume 0.5 in epoch 5"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 4 met by epoch 4": [
+      [
+        [
+          2,
+          "4->5 with volume 0.5 in epoch 2"
+        ],
+        [
+          3,
+          "5->8 with volume 0.5 in epoch 3"
+        ]
+      ],
+      [
+        [
+          3,
+          "4->7 with volume 0.5 in epoch 3"
+        ],
+        [
+          4,
+          "7->8 with volume 0.5 in epoch 4"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 5 met by epoch 0": [
+      [
+        [
+          0,
+          "5->8 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 6 met by epoch 2": [
+      [
+        [
+          1,
+          "6->7 with volume 1.0 in epoch 1"
+        ],
+        [
+          2,
+          "7->8 with volume 1.0 in epoch 2"
+        ]
+      ]
+    ],
+    "Demand at 8 for chunk 8 from 7 met by epoch 0": [
+      [
+        [
+          0,
+          "7->8 with volume 1.0 in epoch 0"
+        ]
+      ]
+    ]
+  },
+  "Solver_Time": 2.8615357875823975
+}

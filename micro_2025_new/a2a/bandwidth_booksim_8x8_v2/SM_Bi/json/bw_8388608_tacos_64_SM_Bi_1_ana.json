@@ -1,0 +1,96 @@
+{
+    "configuration": {
+        "arch_config": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/configs/express_128.cfg",
+        "num_hmcs": 64,
+        "num_vaults": 1,
+        "mini_batch_size": 16,
+        "network": "/home/rayyan/SuperMesh_AE/src/SCALE-Sim/topologies/mlperf/AlphaGoZero.csv",
+        "run_name": "bw_8388608",
+        "outdir": "/home/rayyan/SuperMesh_AE/micro_2025_new/a2a/bandwidth_booksim_8x8_v2/SM_Bi",
+        "booksim_network": "SM_Bi",
+        "booksim_config": "/home/rayyan/SuperMesh_AE/src/booksim2/runfiles/mesh/anynet_SM_Bi_64_200_v2.cfg",
+        "allreduce": "tacos",
+        "verbose": false,
+        "collective": "A2A",
+        "alltoall": "teccl",
+        "all2all": "teccl",
+        "chunks_per_node": 1,
+        "a2a_include_self": false,
+        "num_experts": 0,
+        "top_k": 0,
+        "moe_hidden_dim": 0,
+        "moe_seq_len": 0,
+        "message_buffer_size": 32,
+        "message_size": 4096,
+        "synthetic_data_size": 8388608,
+        "bandwidth": 100,
+        "load_tree": false,
+        "only_save_tree": false,
+        "messages_per_chunk": 3,
+        "save_link_utilization": false,
+        "analytical": false,
+        "per_dim_nodes": 8,
+        "flits_per_packet": 17,
+        "radix": 5,
+        "latency": 20,
+        "per_message_time": 360,
+        "extension": "A2A",
+        "pe_array_height": 128,
+        "pe_array_width": 128,
+        "ifmap_sram_size": 4194304,
+        "filter_sram_size": 4194304,
+        "ofmap_sram_size": 4194304,
+        "ifmap_offset": 0,
+        "filter_offset": 10000000,
+        "ofmap_offset": 20000000,
+        "ifmap_grad_offset": 40000000,
+        "filter_grad_offset": 50000000,
+        "ofmap_grad_offset": 30000000,
+        "data_flow": "os",
+        "tacos_total_message": 32,
+        "nodes": 64,
+        "saved_tree_name": "/home/rayyan/SuperMesh_AE/src/SavedTrees/SM_Bi/SM_Bi_tacos_64",
+        "a2a_total_message": 128,
+        "teccl_total_message": 128,
+        "total_messages": 128,
+        "dump": false
+    },
+    "results": {
+        "performance": {
+            "training": 0,
+            "training_by_layer": null,
+            "total": 5706212,
+            "allreduce": {
+                "total": 5706212,
+                "reduce_scatter": 0
+            },
+            "a2a": 5706212,
+            "total_intra_node_merged_chunks": 0,
+            "total_inter_node_merged_chunks": 0,
+            "total_allgather_packets": 2753329,
+            "total_allgather_waiting_cycles": 1505135546345,
+            "total_allgather_waiting_cycles_before": 37325386657,
+            "average_allgather_waiting_cycles": 546660,
+            "average_allgather_waiting_cycles_before": 13556,
+            "average_allgather_waiting_cycles_total": 560216
+        },
+        "power": {
+            "network": {
+                "dynamic": 3.605883175539848,
+                "static": 37.56413001822169,
+                "total": 41.170013193761534,
+                "router": {
+                    "dynamic": 2.5174359408455436,
+                    "static": 37.117238723501686,
+                    "total": 39.63467466434723
+                },
+                "link": {
+                    "dynamic": 1.0884472346943044,
+                    "static": 0.4468912947200034,
+                    "total": 1.5353385294143078,
+                    "flits": 46806593
+                }
+            }
+        }
+    }
+}

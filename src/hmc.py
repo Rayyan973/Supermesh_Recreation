@@ -130,7 +130,7 @@ class HMC(SimObject):
         if self.args.collective == 'AR' or self.args.collective == 'RS':
             self.computation_state = 'aggregating'
             self.local_eventq.schedule('finish-aggregation', 0)
-        elif self.args.collective == 'AG':
+        elif self.args.collective == 'AG' or self.args.collective == 'A2A':
             self.computation_state = 'idle'
             self.communication_state = 'all-gather'
             self.local_eventq.schedule('all-gather', 0)
@@ -734,7 +734,6 @@ class HMC(SimObject):
                                 schedule[2].remove(src_node_id)
                                 schedule[7][0] = cur_cycle
                                 removed = True
-                                break
 
 
     '''

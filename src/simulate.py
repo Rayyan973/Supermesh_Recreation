@@ -76,7 +76,10 @@ def construct_allreduce(args):
     args.nodes = args.num_hmcs
     network = construct_network(args)
 
-    if args.allreduce == 'pipeline' and args.booksim_network == 'mesh':
+    if args.collective == 'A2A':
+        from allreduce.teccl_alltoall import TecclAlltoall
+        allreduce = TecclAlltoall(args, network)
+    elif args.allreduce == 'pipeline' and args.booksim_network == 'mesh':
         allreduce = TTOPipelineTrees(args, network)
     elif args.allreduce == 'pipeline':
         allreduce = SuperMeshPipelineTrees(args, network)
@@ -350,7 +353,16 @@ def main():
     parser.add_argument('-v', '--verbose', default=False, action='store_true',
                         help='Set the log level to debug, printing out detailed messages during execution.')
     parser.add_argument('--collective', default='AG',
-                        help='Collective type(Compute|AR|RS|AG), default=AG')
+                        help='Collective type(Compute|AR|RS|AG|A2A), default=AG')
+    parser.add_argument('--alltoall', default='teccl', choices=['teccl'],
+                        help='alltoall schedule (teccl), default=teccl')
+    parser.add_argument('--all2all', default='teccl', help='alltoall schedule source')
+    parser.add_argument('--chunks-per-node', default=1, type=int)
+    parser.add_argument('--a2a-include-self', default=False, action='store_true')
+    parser.add_argument('--num-experts', default=0, type=int)
+    parser.add_argument('--top-k', default=0, type=int)
+    parser.add_argument('--moe-hidden-dim', default=0, type=int)
+    parser.add_argument('--moe-seq-len', default=0, type=int)
     parser.add_argument('--message-buffer-size', default=32, type=int,
                         help='message buffer size, default is 0 (infinite)')
     parser.add_argument('--message-size', default=4096, type=int,
@@ -383,8 +395,6 @@ def main():
     # else:
     if args.booksim_network == 'SM_Bi' or args.booksim_network == 'Partial_SM_Bi':
         args.radix = 5
-    elif args.booksim_network == 'SM_Alter' and args.per_dim_nodes % 2 != 0:
-        args.radix = 5
     else:
         args.radix = 4
 
@@ -416,10 +426,14 @@ def main():
 
     args.extension = args.collective
 
-    logfile = '{}/{}_{}_{}_{}_{}_{}_{}.log'.format(logfile_path, args.run_name, args.allreduce, args.num_hmcs,
-                                                   args.booksim_network, net_name, config_name, args.extension)
-    jsonfile_name = '{}/{}_{}_{}_{}_{}_{}_{}.json'.format(jsonfile_path, args.run_name, args.allreduce, args.num_hmcs,
-                                                     args.booksim_network, net_name, config_name, args.extension)
+    if args.collective == 'A2A':
+        logfile = '{}/{}_{}_{}_{}_1_ana.log'.format(logfile_path, args.run_name, args.allreduce, args.num_hmcs, args.booksim_network)
+        jsonfile_name = '{}/{}_{}_{}_{}_1_ana.json'.format(jsonfile_path, args.run_name, args.allreduce, args.num_hmcs, args.booksim_network)
+    else:
+        logfile = '{}/{}_{}_{}_{}_{}_{}_{}.log'.format(logfile_path, args.run_name, args.allreduce, args.num_hmcs,
+                                                       args.booksim_network, net_name, config_name, args.extension)
+        jsonfile_name = '{}/{}_{}_{}_{}_{}_{}_{}.json'.format(jsonfile_path, args.run_name, args.allreduce, args.num_hmcs,
+                                                         args.booksim_network, net_name, config_name, args.extension)
     link_utilization_file = '{}/{}_{}_{}_{}_{}.pkl'.format(utilization_path, args.run_name, args.allreduce, args.num_hmcs,
                                                            args.booksim_network, args.extension)
 
@@ -581,8 +595,6 @@ def main():
     available_nis_src = {}
     available_nis_dest = {}
     ni_packets = {}
-    if args.booksim_network == 'SM_Alter' and args.per_dim_nodes % 2 != 0:
-        temp_radix = 5
     for i in range(args.num_hmcs):
         messages_sent[i] = [0] * temp_radix
         sending[i] = [None for j in range(temp_radix)]
@@ -745,19 +757,23 @@ def main():
     sim['results']['performance'] = {}
     sim['results']['performance']['training'] = compute_cycles
     sim['results']['performance']['training_by_layer'] = hmcs[0].back_time
-    if args.allreduce == 'teccl':
+    if args.allreduce == 'teccl' and args.collective != 'A2A':
         # For TE-CCL, we only simulate AG time and multiply with 2.
         sim['results']['performance']['total'] = cycles * 2
     else:
         sim['results']['performance']['total'] = cycles
     sim['results']['performance']['allreduce'] = {}
-    if args.allreduce == 'teccl':
+    if args.allreduce == 'teccl' and args.collective != 'A2A':
         # For TE-CCL, we only simulate AG time and multiply with 2.
         sim['results']['performance']['allreduce']['total'] = allreduce_cycles * 2
     else:
         sim['results']['performance']['allreduce']['total'] = allreduce_cycles
+    if args.collective == 'A2A':
+        sim['results']['performance']['a2a'] = cycles
+        sim['results']['performance']['total_intra_node_merged_chunks'] = 0
+        sim['results']['performance']['total_inter_node_merged_chunks'] = 0
     if args.collective != 'Compute':
-        if args.allreduce == 'teccl':
+        if args.allreduce == 'teccl' and args.collective != 'A2A':
             sim['results']['performance']['allreduce']['reduce_scatter'] = allreduce_cycles
         else:
             sim['results']['performance']['allreduce']['reduce_scatter'] = reduce_scatter_time
